@@ -132,7 +132,7 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 `#`  
 `#FS_COMMUNICATION_IMPL="Y"`
 
-c)
+c)  
 From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 
 
