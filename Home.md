@@ -6,4 +6,17 @@ This page lists down the steps to integrate a new device with InstaMsg-Library i
 
 InstaMsg code is broadly divided into two categories ::
 
-* **Common**
+* **Common** code, which is completely device-agnostic. The device-implementors must not worry of this section.
+* **Device-Specific** code, which needs to be implemented per-device.
+
+Ultimately, a single-binary would be built, using the code of both the **Common** and **Device-Specific** sections.
+
+Another very important thing to know is that all the **Common** code is ::
+
+* **100% bare-metal C**. This means that this section of code is compilable on any device with a bare-metal-C compiler, and does not require any fancy OS-libraries.
+* **Single-Threaded Code**. This is in keeping with the mantra of sticking to bare-metal-C (because multi-threading libraries are very device-specific, with some devices not having the luxury of multi-threading at all.
+
+**Device-Specific** code-implementors are free to choose whatever libraries they desire.
+The only things that should be remembered ::
+
+* The entry- and exit-points of the **Device-specific** code-methods must be wrapped in a pseudo-synchronous context. For example, a device might choose to implement a method *get_modem_serial_number* through a AT-command which responds in an (asynchronous) interrupt-driven manner. This is fine, as long as the **Common** driver/callee code receives the result of *get_modem_serial_number* in a pseudo-synchronous manner.
