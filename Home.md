@@ -206,4 +206,13 @@ It too gives failure logs as below ::
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
 
+##10)
+As is evident in steps 8) and 9), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
+
+* `void connect_underlying_socket_medium_try_once(Socket* socket)`  
+* `int socket_read(Socket* socket, unsigned char* buffer, int len, unsigned char guaranteed)`  
+* `int socket_write(Socket* socket, unsigned char* buffer, int len)`    
+* `void release_underlying_socket_medium_guaranteed(Socket* socket)`  
+
+Please **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
 
