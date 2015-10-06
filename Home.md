@@ -10,7 +10,7 @@ InstaMsg code is divided into two categories ::
 
 * **Device-Specific** code, which needs to be implemented per-device.
 
-Ultimately, a single-binary would be built, using the code of both the **Common** and **Device-Specific** sections.
+Ultimately, a single-binary would be built, by compiling+linking the code of both the **Common** and **Device-Specific** sections together.
 
 
 ### Other important things to know
