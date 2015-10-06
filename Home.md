@@ -13,7 +13,9 @@ Ultimately, a single-binary would be built, using the code of both the **Common*
 
 ### Other important things to know
 
-* **Common** code is **100% bare-metal C**. This means that this section of code is compilable on any device with a bare-metal-C compiler, and does not require any fancy OS-libraries.
+* **Common** code is **100% bare-metal C**.
+
+ This means that this section of code is compilable on any device with a bare-metal-C compiler, and does not require any fancy OS-libraries.
 * **Common** code is **100% Single-Threaded Code**. This is in keeping with the mantra of sticking to bare-metal-C (because multi-threading libraries are very device-specific, with some devices not having the luxury of multi-threading at all).
 * **Device-Specific** code-implementors are free to choose whatever libraries they desire.
 The only thing that should be remembered is that the entry- and exit-points of the **Device-specific** code-methods must be wrapped in a pseudo-synchronous context. For example, a device might choose to implement a method *get_modem_serial_number* through a AT-command which responds in an (asynchronous) interrupt-driven manner. This is fine, as long as the **Common** driver/callee code receives the result of *get_modem_serial_number* in a pseudo-synchronous manner.
