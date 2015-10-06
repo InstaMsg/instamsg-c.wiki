@@ -13,13 +13,13 @@ InstaMsg code is divided into two categories ::
 Ultimately, a single-binary would be built, by compiling-and-linking the code of both the **Common** and **Device-Specific** sections together.
 
 
-### Other important things to know
+### Important things to know
 
 * **Common** code is **100% bare-metal C**.
 
  This means that this section of code is compilable on any device with a bare-metal-C compiler, and does not require any fancy OS-libraries.
 
- Obviously, above code is (also) compilable on advanced C-compilers (since every C-compiler, however small or advanced, has to support bare-metal-C rules :) ).
+ This inherently means that above code is compilable on ***any*** C-compilers (since every C-compiler, however small or advanced, has to support bare-metal-C rules).
 
 * **Common** code is **100% Single-Threaded Code**. 
 
