@@ -310,25 +310,25 @@ and the following logs are observed in the log-interface of this second-instance
 `Publishing message [Test 1] to topic [listener_topic]`  
 `Published successfully.`  
 
-`PUBACK received for msg-id [1]`  
-`PUBCOMP received for msg-id [1]`  
-`Publishing message [Test 2] to topic [listener_topic]`  
-`Published successfully.`  
-
-`PUBACK received for msg-id [2]`  
-`PUBCOMP received for msg-id [2]`  
-`Publishing message [Test 3] to topic [listener_topic]`  
-`Published successfully.`  
-
-`PUBACK received for msg-id [3]`  
-`PUBCOMP received for msg-id [3]`  
-`Publishing message [Test 4] to topic [listener_topic]`  
-`Published successfully.`  
-
 `PUBACK received for msg-id [4]`  
 `PUBCOMP received for msg-id [4]`  
-`Publishing message [Test 5] to topic [listener_topic]`  
+`Publishing message [Test 2] to topic [listener_topic]`  
 `Published successfully.`  
 
 `PUBACK received for msg-id [5]`  
 `PUBCOMP received for msg-id [5]`  
+`Publishing message [Test 3] to topic [listener_topic]`  
+`Published successfully.`  
+
+`PUBACK received for msg-id [6]`  
+`PUBCOMP received for msg-id [6]`  
+`Publishing message [Test 4] to topic [listener_topic]`  
+`Published successfully.`  
+
+`PUBACK received for msg-id [7]`  
+`PUBCOMP received for msg-id [7]`  
+`Publishing message [Test 5] to topic [listener_topic]`  
+`Published successfully.`  
+
+`PUBACK received for msg-id [8]`  
+`PUBCOMP received for msg-id [8]`  
