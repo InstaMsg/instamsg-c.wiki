@@ -39,7 +39,7 @@ The "publisher" binary will publish MQTT-messages on a particular topic, and the
 
 Note that the entire application-specific code for "publisher" and "subscriber" applications lies in the **Common** section, and so the device-implementor(s) does not need to worry about the application-logic.
 
-Both of "publisher" and "subscriber" applications use **Device-Specific** InstaMsg-code. So, once the **Device-Specific** InstaMsg-interfaces are implemented, both "publisher" and "subscriber" binaries would be compilable for that device (since both "publisher" and "subscriber" link to the ***same*** device-specific InstaMsg-code.
+Once the **Device-Specific** InstaMsg-interfaces are implemented, both "publisher" and "subscriber" binaries would be compilable for that device (since both "publisher" and "subscriber" link to the ***same*** device-specific InstaMsg-code.
 
 # Steps
 
