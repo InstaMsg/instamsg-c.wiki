@@ -98,3 +98,14 @@ Both these commands must run successfully without any errors. If not, the file *
 `./build_binary.sh publisher test_device`  
 `./build_binary.sh subscriber test_device`
 
+5)  
+Now, that the binaries are compiled, we must run them.
+But before that, we need a "logger", by which we can track what the binary is doing.
+
+(Unfortunately), this section is in **Device-Specific** section, and the device will have to implement the logging interface.
+
+Two options exist ::
+
+#### File-System-Based Logger
+#### Serial Logger
+
