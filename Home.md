@@ -19,6 +19,8 @@ Ultimately, a single-binary would be built, by compiling-and-linking the code of
 
  This means that this section of code is compilable on any device with a bare-metal-C compiler, and does not require any fancy OS-libraries.
 
+ Obviously, above code is (also) compilable on advanced C-compilers (since every C-compiler, however small or advanced, has to support bare-metal-C rules :) ).
+
 
 * **Common** code is **100% Single-Threaded Code**. 
 
@@ -27,4 +29,6 @@ Ultimately, a single-binary would be built, by compiling-and-linking the code of
 
 * **Device-Specific** code-implementors are free to choose whatever libraries they desire.
 
- The only thing that should be remembered is that the entry- and exit-points of every device-specific code-method must be wrapped in a pseudo-synchronous context. For example, a device might choose to implement a method *get_modem_serial_number* through a AT-command which responds in an (asynchronous) interrupt-driven manner. This is fine, as long as the **Common** driver/callee code receives the result of *get_modem_serial_number* in a pseudo-synchronous manner.
+ The only thing that should be remembered is that the entry- and exit-points of every device-specific code-method must be wrapped in a pseudo-synchronous context. 
+
+ For example, a device might choose to implement a method *get_modem_serial_number* through a AT-command which responds in an (asynchronous) interrupt-driven manner. This is fine, as long as the **Common** driver/callee code receives the result of *get_modem_serial_number* in a pseudo-synchronous manner.
