@@ -135,7 +135,7 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 
 
-#####5.b)  
+#####5.b)
 #####Serial Logger
 
 If device chooses to use this, then the device must implement the following three methods in **device/test_device/instamsg/device_serial_logger.c**
