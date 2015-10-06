@@ -4,7 +4,7 @@ This page lists down the steps to integrate a new device with InstaMsg-Library i
 
 # Overview of the code-architecture
 
-InstaMsg code is broadly divided into two categories ::
+InstaMsg code is divided into two categories ::
 
 * **Common** code, which is completely device-agnostic. The device-implementors must not worry of this section.
 
