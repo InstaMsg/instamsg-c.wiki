@@ -22,9 +22,11 @@ Ultimately, a single-binary would be built, by compiling-and-linking the code of
  Obviously, above code is (also) compilable on advanced C-compilers (since every C-compiler, however small or advanced, has to support bare-metal-C rules :) ).
 
 
+
 * **Common** code is **100% Single-Threaded Code**. 
 
  This is in keeping with the mantra of sticking to bare-metal-C (because multi-threading libraries are very device-specific, with some devices not having the luxury of multi-threading at all).
+
 
 
 * **Device-Specific** code-implementors are free to choose whatever libraries they desire.
