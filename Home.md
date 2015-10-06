@@ -222,7 +222,7 @@ For GSM devices, additional following things need to be done ::
 
 Implement the following method in **device/test_device/instamsg/device_socket.c**
 
-`void get_latest_sms_containing_substring(Socket *socket, char *buffer, const char *prefix)`
+`void get_latest_sms_containing_substring(Socket *socket, char *buffer, const char *substring)`
 
 Uncomment the following in **device/test_device/instamsg/Makefile**
 
@@ -237,3 +237,50 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 `# Above parameters are required to make a connection to the Mobile-APN.`  
 `#`  
 `#IS_GSM_DEVICE="Y"`
+
+##12)
+On second instance of the particular **test_device**, run the "publisher" binary as ::
+
+`./build/publisher/test_device/instamsg`
+
+and the following logs are observed in the log-interface of this second-instance ::
+
+`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Connected successfully to InstaMsg-Server.`  
+`Received client-id from server via PROVACK [2ebb9430-aa9d-11e4-a4c6-404014d5dd81]`  
+
+
+`The special-topics value :: `  
+
+
+`FILES_TOPIC = [instamsg/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/files],`  
+`REBOOT_TOPIC = [instamsg/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/reboot],`  
+`ENABLE_SERVER_LOGGING_TOPIC = [instamsg/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/enableServerLogging],`  
+`SERVER_LOGS_TOPIC = [instamsg/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/logs],`  
+`FILE_UPLOAD_URL = [/api/beta/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/files]`  
+
+`Publishing message [Test 1] to topic [listener_topic]`  
+`Published successfully.`  
+
+`PUBACK received for msg-id [1]`  
+`PUBCOMP received for msg-id [1]`  
+`Publishing message [Test 2] to topic [listener_topic]`  
+`Published successfully.`  
+
+`PUBACK received for msg-id [2]`  
+`PUBCOMP received for msg-id [2]`  
+`Publishing message [Test 3] to topic [listener_topic]`  
+`Published successfully.`  
+
+`PUBACK received for msg-id [3]`  
+`PUBCOMP received for msg-id [3]`  
+`Publishing message [Test 4] to topic [listener_topic]`  
+`Published successfully.`  
+
+`PUBACK received for msg-id [4]`  
+`PUBCOMP received for msg-id [4]`  
+`Publishing message [Test 5] to topic [listener_topic]`  
+`Published successfully.`  
+
+`PUBACK received for msg-id [5]`  
+`PUBCOMP received for msg-id [5]`  
