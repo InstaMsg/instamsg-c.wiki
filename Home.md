@@ -63,6 +63,9 @@ and change the following to the compiler that is to be used for compiling-code f
 
 `# Compile-cum-Link command for the platform.`  
 `#`  
+`# Please note that compilation-and-linking is done all in one step`  
+`# (and not in two separate "compile" and "link" steps.`  
+`#`  
 `COMPILE_COMMAND="gcc "`  
 
 Also, if the device is an embedded-device, the code would also need to be flashed on the device. That can be done by specifying the extra commands via the following section ::
