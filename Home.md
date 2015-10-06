@@ -110,7 +110,7 @@ Two options exist ::
 
 ##### File-System-Based Logger
 
-If device chooses to use this, then the device must do the following two sub-steps ::
+If device chooses to use this, then the device must do the following three sub-steps ::
 
 a)  
 Implement the following four methods in **device/test_device/instamsg/device_file_system.c**
@@ -131,6 +131,9 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 `# Uncomment the following, if device provides File-System-Implementation.`  
 `#`  
 `#FS_COMMUNICATION_IMPL="Y"`
+
+c)
+From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 
 
 ##### Serial Logger
