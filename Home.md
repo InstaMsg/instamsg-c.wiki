@@ -186,4 +186,24 @@ Following logs are obtained ::
 `Socket not available at physical layer .. so packet cannot be sent to server.`  
 `Publishing failed, error-code = [-1]`  
 
+##9)
+Kill the "publisher" binary, and similarly run the "subscriber" binary ::
+
+`./build/subscriber/test_device/instamsg`  
+
+It too gives failure logs as below ::
+
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
+
 
