@@ -48,8 +48,8 @@ Once the **Device-Specific** InstaMsg-interfaces are implemented, both "publishe
 ###1)
 Clone the repository
 
-`git clone git@github.com:InstaMsg/instamsg-c.git`  
-`cd instamsg-c`
+* `git clone git@github.com:InstaMsg/instamsg-c.git`  
+* `cd instamsg-c`
 
 ###2)
 Create a folder for the new-device, in which the **Device-Specific** code will be implemented.  
@@ -140,10 +140,10 @@ From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 
 If device chooses to use this, then the device must implement the following three methods in **device/test_device/instamsg/device_serial_logger.c**
 
-`void init_serial_logger()`  
+* `void init_serial_logger()`  
 
-`int serial_logger_write(unsigned char* buffer, int len)`  
+* `int serial_logger_write(unsigned char* buffer, int len)`  
 
-`void release_serial_logger()` 
+* `void release_serial_logger()` 
 
 
