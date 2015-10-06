@@ -220,7 +220,7 @@ Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linu
 If the implementation in 10) is secure, uncomment the following in **device/test_device/instamsg/Makefile**
 
 `# Uncomment the following, if the socket-implementation provided `  
-`#by the device is secured.`  
+`# by the device is secured.`  
 `#`  
 `#IS_SSL="Y"`
 
