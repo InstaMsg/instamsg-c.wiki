@@ -39,4 +39,9 @@ Clone the repository
 `git clone git@github.com:InstaMsg/instamsg-c.git`  
 `cd instamsg-c`
 
+2)  
+Create a folder for the new-device, in which the **Device-Specific** code will be implemented.  
+
+`cp -r device/stub/ device/test_device`
+
 
