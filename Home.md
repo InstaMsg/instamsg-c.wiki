@@ -238,7 +238,43 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 `#`  
 `#IS_GSM_DEVICE="Y"`
 
-##12)
+##11)
+On first instance of the particular **test_device", run the "subscriber" binary as ::
+
+`./build/subscriber/test_device/instamsg`
+
+and the following logs are observed in the log-interface of this first-instance ::
+
+`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Connected successfully to InstaMsg-Server.`  
+`Publishing message [] to topic [instamsg/client/session]`  
+`Published successfully.`  
+
+`Publishing message [] to topic [instamsg/client/metadata]`  
+`Published successfully.`  
+
+`Publishing message [] to topic [instamsg/client/signalinfo]`  
+`Published successfully.`  
+
+`Subscribing to topic [listener_topic]`  
+`Subscribed successfully.`  
+
+`Received client-id from server via PROVACK [d0f52040-a890-11e4-bf6e-404014d5dd81]`  
+
+
+`The special-topics value :: `  
+
+
+`FILES_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/files],`  
+`REBOOT_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/reboot],`  
+`ENABLE_SERVER_LOGGING_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/enableServerLogging],`  
+`SERVER_LOGS_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/logs],`  
+`FILE_UPLOAD_URL = [/api/beta/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/files]`  
+
+**As is seen, the "subscriber" binary** has successfully subscribed to "listener_topic", and will receive messages whenever someone publishes messages on this "listener_topic".
+
+
+##13)
 On second instance of the particular **test_device**, run the "publisher" binary as ::
 
 `./build/publisher/test_device/instamsg`
