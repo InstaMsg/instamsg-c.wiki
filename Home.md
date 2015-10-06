@@ -116,11 +116,11 @@ If device chooses to use this, then the device must do the following three sub-s
 5.a.i)  
 Implement (at a minimum) the following three methods in **device/test_device/instamsg/device_file_system.c**
 
-`void connect_underlying_file_system_medium_guaranteed(FileSystem* fs)`  
+* `void connect_underlying_file_system_medium_guaranteed(FileSystem* fs)`  
 
-`int file_system_write(FileSystem *fs, unsigned char* buffer, int len)` 
+* `int file_system_write(FileSystem *fs, unsigned char* buffer, int len)` 
 
-`void release_underlying_file_system_medium_guaranteed(FileSystem* fs)` 
+* `void release_underlying_file_system_medium_guaranteed(FileSystem* fs)` 
 
 Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.h** for implementation-example of the above 4 methods.
 
