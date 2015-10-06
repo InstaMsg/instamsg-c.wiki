@@ -214,5 +214,26 @@ As is evident in steps 8) and 9), there is no connectivity, hence none of the bi
 * `int socket_write(Socket* socket, unsigned char* buffer, int len)`    
 * `void release_underlying_socket_medium_guaranteed(Socket* socket)`  
 
-Please **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
+Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
 
+##11) (Only applicable for GSM-devices)
+
+For GSM devices, additional following things need to be done ::
+
+* Implement the following method in **device/test_device/instamsg/device_socket.c**
+
+`void get_latest_sms_containing_substring(Socket *socket, char *buffer, const char *prefix)`
+
+* Uncomment the following in **device/test_device/instamsg/Makefile**
+
+`# Uncomment the following, if device is a GSM-device.`  
+`# Uncommenting this, causes the device to wait for a SMS`  
+`# from the InstaMsg-server, containing the following params ::`  
+`#`  
+`#       APN`  
+`#       APN-Username`  
+`#       APN-Password`  
+`#`  
+`# Above parameters are required to make a connection to the Mobile-APN.`  
+`#`  
+`#IS_GSM_DEVICE="Y"`
