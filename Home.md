@@ -88,4 +88,13 @@ Also, if the device is an embedded-device, the code would also need to be flashe
 `#`  
 `#declare -a FINAL_COMMANDS=("command-1" "command-2" "and" "so" "on") `  
 
+4)  
+Next, run the following two commands, which compile the "publisher" and "subscriber" binaries for test_device.  
+
+Both these commands must run successfully without any errors. If not, the file **device/test_device/instamsg/Makefile** needs to be re-examined and modified accordingly.  
+
+***Please do not move forward, unless the commands run to perfection. There is no point moving forward if this step is not passed successfully***.
+
+`./build_binary.sh publisher test_device`  
+`./build_binary.sh subscriber test_device`
 
