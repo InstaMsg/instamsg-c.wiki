@@ -121,7 +121,7 @@ Implement (at a minimum) the following three methods in **device/test_device/ins
 
 `void release_underlying_file_system_medium_guaranteed(FileSystem* fs)` 
 
-Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.c** for implementation-example of the above 4 methods.
+Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.h** for implementation-example of the above 4 methods.
 
 5.a.ii)  
 Uncomment the following in **device/test_device/instamsg/Makefile**
@@ -144,13 +144,4 @@ If device chooses to use this, then the device must implement the following thre
 
 `void release_serial_logger()` 
 
-5.a.ii)  
-Uncomment the following in **device/test_device/instamsg/Makefile**
-
-`# Uncomment the following, if device provides File-System-Implementation.`  
-`#`  
-`#FS_COMMUNICATION_IMPL="Y"`
-
-5.a.iii)  
-From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 
