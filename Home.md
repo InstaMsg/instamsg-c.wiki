@@ -145,8 +145,18 @@ If device chooses to use this, then the device must implement the following thre
 * `void release_serial_logger()` 
 
 ##6)
-Re-compile the binaries, as per step 4).
+Also, the following methods need to be implemented in **device/test_device/instamsg/device_time.c**, else the binaries will crash due to not-available timer-functions.
+
+* `void init_global_timer()`  
+* `unsigned long getMinimumDelayPossibleInMicroSeconds()`  
+* `void minimumDelay()`  
+* `unsigned long getCurrentTick()`
+
+Please refer **device/linux_desktop/instamsg/device_time.c** for example-implementations.
 
 ##7)
+Re-compile the binaries, as per step 4).
+
+##8)
 
 
