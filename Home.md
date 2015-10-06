@@ -43,18 +43,18 @@ Once the **Device-Specific** InstaMsg-interfaces are implemented, both "publishe
 
 # Steps
 
-###1
+###1)
 Clone the repository
 
 `git clone git@github.com:InstaMsg/instamsg-c.git`  
 `cd instamsg-c`
 
-###2
+###2)
 Create a folder for the new-device, in which the **Device-Specific** code will be implemented.  
 
 `cp -r device/stub/ device/test_device`
 
-3)  
+###3)  
 Open the file
 
 `vim device/test_device/instamsg/Makefile`  
@@ -88,7 +88,7 @@ Also, if the device is an embedded-device, the code would also need to be flashe
 `#`  
 `#declare -a FINAL_COMMANDS=("command-1" "command-2" "and" "so" "on") `  
 
-4)  
+###4)  
 Next, run the following two commands, which compile the "publisher" and "subscriber" binaries for test_device.  
 
 Both these commands must run successfully without any errors. If not, the file **device/test_device/instamsg/Makefile** needs to be re-examined and modified accordingly.  
@@ -98,7 +98,7 @@ Both these commands must run successfully without any errors. If not, the file *
 `./build_binary.sh publisher test_device`  
 `./build_binary.sh subscriber test_device`
 
-5)  
+###5)  
 Now, that the binaries are compiled, we must run them.
 But before that, we need a "logger", by which we can track what the binary is doing.
 
@@ -106,6 +106,6 @@ But before that, we need a "logger", by which we can track what the binary is do
 
 Two options exist ::
 
-#### File-System-Based Logger
-#### Serial Logger
+###### File-System-Based Logger
+###### Serial Logger
 
