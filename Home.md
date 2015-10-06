@@ -110,7 +110,10 @@ Two options exist ::
 
 ##### File-System-Based Logger
 
-If device chooses to use this, then the device must implement the following four methods in **device/test_device/instamsg/device_file_system.c**
+If device chooses to use this, then the device must do the following two sub-steps ::
+
+a)  
+Implement the following four methods in **device/test_device/instamsg/device_file_system.c**
 
 `void connect_underlying_file_system_medium_guaranteed(FileSystem* fs)`  
 
@@ -121,5 +124,14 @@ If device chooses to use this, then the device must implement the following four
 `void release_underlying_file_system_medium_guaranteed(FileSystem* fs)` 
 
 Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.c** for implementation-example of the above 4 methods.
+
+b)  
+Uncomment the following in **device/test_device/instamsg/Makefile**
+
+`# Uncomment the following, if device provides File-System-Implementation.`  
+`#`  
+`#FS_COMMUNICATION_IMPL="Y"`
+
+
 ##### Serial Logger
 
