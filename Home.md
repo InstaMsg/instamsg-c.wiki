@@ -242,7 +242,7 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 Re-compile the binaries, as per step 4).
 
 ##13)
-On first instance of the particular **test_device", run the "subscriber" binary as ::
+On first instance of the particular **test_device**, run the "subscriber" binary as ::
 
 `./build/subscriber/test_device/instamsg`
 
