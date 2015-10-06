@@ -216,7 +216,14 @@ As is evident in steps 8) and 9), there is no connectivity, hence none of the bi
 
 Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
 
-##11) (Only applicable for GSM-devices)
+#11)
+If the implementation in 10) is secure, uncomment the following in **device/test_device/instamsg/Makefile**
+
+`# Uncomment the following, if the socket-implementation provided by the device is secured.`  
+`#`  
+#IS_SSL="Y"
+
+##12) (Only applicable for GSM-devices)
 
 For GSM devices, additional following things need to be done ::
 
@@ -238,11 +245,11 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 `#`  
 `#IS_GSM_DEVICE="Y"`
 
-##12)
+##13)
 Re-compile the binaries, as per step 4).
 
-##13)
-On first instance of the particular **test_device**, run the "subscriber" binary as ::
+##14)
+On **first** instance of the particular test_device, run the **subscriber** binary as ::
 
 `./build/subscriber/test_device/instamsg`
 
@@ -277,8 +284,8 @@ and the following logs are observed in the log-interface of this first-instance 
 **As is seen, the "subscriber" binary has successfully subscribed to "listener_topic", and will receive messages whenever someone publishes messages on this "listener_topic".**
 
 
-##14)
-On second instance of the particular **test_device**, run the "publisher" binary as ::
+##15)
+On **second** instance of the particular test_device, run the **publisher** binary as ::
 
 `./build/publisher/test_device/instamsg`
 
