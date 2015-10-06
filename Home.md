@@ -33,13 +33,13 @@ Ultimately, a single-binary would be built, by compiling-and-linking the code of
 
 # Motive
 
-We will add the **Device-Specific** InstaMsg-code for a test_device, and then use this code to create two minimalistic applications titled "publisher" and "subscriber" for this new test_device.
+We will add the **Device-Specific** InstaMsg-code for a test_device, and then use this code to build two minimalistic applications titled "publisher" and "subscriber" for this new test_device.
 
 The "publisher" binary will publish MQTT-messages on a particular topic, and the "subscriber" binary will receive these MQTT-messages (after the "subscriber" binary has subscribed to that particular topic on which the "publisher" binary is publishing messages).
 
-Note that the entire application-specific code for "Publisher" and "Subscriber" applications lies in the **Common** section, and so the device-implementor(s) does not need to worry about the application-logic.
+Note that the entire application-specific code for "publisher" and "subscriber" applications lies in the **Common** section, and so the device-implementor(s) does not need to worry about the application-logic.
 
-Both of "Publisher" and "Subscriber" applications use **Device-Specific** InstaMsg-code. So, once the **Device-Specific** interfaces are implemented, both "Publisher" and "Subscriber" binaries would be compilable for that device (since both "Publisher" and "Subscriber" link to the ***same*** device-specific code.
+Both of "publisher" and "subscriber" applications use **Device-Specific** InstaMsg-code. So, once the **Device-Specific** InstaMsg-interfaces are implemented, both "publisher" and "subscriber" binaries would be compilable for that device (since both "publisher" and "subscriber" link to the ***same*** device-specific InstaMsg-code.
 
 # Steps
 
