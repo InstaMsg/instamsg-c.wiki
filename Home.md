@@ -160,30 +160,30 @@ Now with logger- and timer-interfaces implemented, run the "publisher" binary, a
 
 Following logs are obtained ::
 
-Socket not available at physical layer .. so nothing can be read from socket.
-Publishing message [Test 1] to topic [listener_topic]
-Socket not available at physical layer .. so packet cannot be sent to server.
-Publishing failed, error-code = [-1]
+`Socket not available at physical layer .. so nothing can be read from socket.`
+`Publishing message [Test 1] to topic [listener_topic]`
+`Socket not available at physical layer .. so packet cannot be sent to server.`
+`Publishing failed, error-code = [-1]`
 
-COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].
-Socket not available at physical layer .. so nothing can be read from socket.
-No result obtained for msgId [1] in the specified period
-Publishing message [Test 2] to topic [listener_topic]
-Socket not available at physical layer .. so packet cannot be sent to server.
-Publishing failed, error-code = [-1]
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
+`Socket not available at physical layer .. so nothing can be read from socket.`
+`No result obtained for msgId [1] in the specified period`
+`Publishing message [Test 2] to topic [listener_topic]`
+`Socket not available at physical layer .. so packet cannot be sent to server.`
+`Publishing failed, error-code = [-1]`
 
-COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].
-Socket not available at physical layer .. so nothing can be read from socket.
-No result obtained for msgId [2] in the specified period
-Publishing message [Test 3] to topic [listener_topic]
-Socket not available at physical layer .. so packet cannot be sent to server.
-Publishing failed, error-code = [-1]
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
+`Socket not available at physical layer .. so nothing can be read from socket.`
+`No result obtained for msgId [2] in the specified period`
+`Publishing message [Test 3] to topic [listener_topic]`
+`Socket not available at physical layer .. so packet cannot be sent to server.`
+`Publishing failed, error-code = [-1]`
 
-COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].
-Socket not available at physical layer .. so nothing can be read from socket.
-No result obtained for msgId [3] in the specified period
-Publishing message [Test 4] to topic [listener_topic]
-Socket not available at physical layer .. so packet cannot be sent to server.
-Publishing failed, error-code = [-1]
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
+`Socket not available at physical layer .. so nothing can be read from socket.`
+`No result obtained for msgId [3] in the specified period`
+`Publishing message [Test 4] to topic [listener_topic]`
+`Socket not available at physical layer .. so packet cannot be sent to server.`
+`Publishing failed, error-code = [-1]`
 
 
