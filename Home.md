@@ -111,8 +111,12 @@ Two options exist ::
 If device chooses to use this, then the device must implement the following three methods in **device/test_device/instamsg/device_file_system.c**
 
 `void connect_underlying_file_system_medium_guaranteed(FileSystem* fs)`  
-`int file_system_read(FileSystem *fs, unsigned char* buffer, int len, unsigned char guaranteed)`  
-`int file_system_write(FileSystem *fs, unsigned char* buffer, int len)`  
+`int file_system_read(FileSystem *fs,
+                      unsigned char* buffer,
+                      int len,
+                      unsigned char guaranteed)`  
+`int file_system_write(FileSystem *fs, unsigned char* buffer, int len)` 
+`void release_underlying_file_system_medium_guaranteed(FileSystem* fs)` 
 
 
 ###### Serial Logger
