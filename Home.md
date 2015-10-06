@@ -7,9 +7,11 @@ This page lists down the steps to integrate a new device with InstaMsg-Library i
 InstaMsg code is broadly divided into two categories ::
 
 * **Common** code, which is completely device-agnostic. The device-implementors must not worry of this section.
+
 * **Device-Specific** code, which needs to be implemented per-device.
 
 Ultimately, a single-binary would be built, using the code of both the **Common** and **Device-Specific** sections.
+
 
 ### Other important things to know
 
