@@ -30,3 +30,8 @@ Ultimately, a single-binary would be built, by compiling-and-linking the code of
  The only thing that should be remembered is that the entry- and exit-points of every device-specific code-method must be wrapped in a pseudo-synchronous context. 
 
  For example, a device might choose to implement a method *get_modem_serial_number* through a AT-command which responds in an (asynchronous) interrupt-driven manner. This is fine, as long as the **Common** driver/callee code receives the result of *get_modem_serial_number* in a pseudo-synchronous manner.
+
+# Steps
+
+    git clone git@github.com:InstaMsg/instamsg-c.git
+
