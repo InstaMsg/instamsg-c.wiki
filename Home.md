@@ -238,7 +238,10 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 `#`  
 `#IS_GSM_DEVICE="Y"`
 
-##11)
+##12)
+Re-compile the binaries, as per step 4).
+
+##13)
 On first instance of the particular **test_device", run the "subscriber" binary as ::
 
 `./build/subscriber/test_device/instamsg`
@@ -274,7 +277,7 @@ and the following logs are observed in the log-interface of this first-instance 
 **As is seen, the "subscriber" binary** has successfully subscribed to "listener_topic", and will receive messages whenever someone publishes messages on this "listener_topic".
 
 
-##13)
+##14)
 On second instance of the particular **test_device**, run the "publisher" binary as ::
 
 `./build/publisher/test_device/instamsg`
