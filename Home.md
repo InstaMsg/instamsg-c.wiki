@@ -144,4 +144,9 @@ If device chooses to use this, then the device must implement the following thre
 
 * `void release_serial_logger()` 
 
+##6)
+Re-compile the binaries, as per step 4).
+
+##7)
+
 
