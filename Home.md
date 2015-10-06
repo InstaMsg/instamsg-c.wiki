@@ -220,11 +220,11 @@ Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linu
 
 For GSM devices, additional following things need to be done ::
 
-* Implement the following method in **device/test_device/instamsg/device_socket.c**
+Implement the following method in **device/test_device/instamsg/device_socket.c**
 
 `void get_latest_sms_containing_substring(Socket *socket, char *buffer, const char *prefix)`
 
-* Uncomment the following in **device/test_device/instamsg/Makefile**
+Uncomment the following in **device/test_device/instamsg/Makefile**
 
 `# Uncomment the following, if device is a GSM-device.`  
 `# Uncommenting this, causes the device to wait for a SMS`  
