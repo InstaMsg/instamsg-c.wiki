@@ -54,4 +54,17 @@ Create a folder for the new-device, in which the **Device-Specific** code will b
 
 `cp -r device/stub/ device/test_device`
 
+3)  
+Open the file
+
+`vim device/test_device/instamsg/Makefile`  
+
+and change the following to the compiler that is to be used for compiling-code for this device.
+
+`# Compile-cum-Link command for the platform.`
+`#`
+`COMPILE_COMMAND="gcc "`
+
+Also, if 
+
 
