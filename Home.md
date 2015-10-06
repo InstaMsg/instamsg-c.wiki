@@ -116,9 +116,7 @@ a)
 Implement (at a minimum) the following three methods in **device/test_device/instamsg/device_file_system.c**
 
 * `void connect_underlying_file_system_medium_guaranteed(FileSystem* fs)`  
-
 * `int file_system_write(FileSystem *fs, unsigned char* buffer, int len)` 
-
 * `void release_underlying_file_system_medium_guaranteed(FileSystem* fs)` 
 
 Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.h** for implementation-example of the above 4 methods.
@@ -139,9 +137,7 @@ From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 If device chooses to use this, then the device must implement the following three methods in **device/test_device/instamsg/device_serial_logger.c**
 
 * `void init_serial_logger()`  
-
 * `int serial_logger_write(unsigned char* buffer, int len)`  
-
 * `void release_serial_logger()` 
 
 ##6)
