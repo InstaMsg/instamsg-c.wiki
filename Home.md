@@ -221,7 +221,7 @@ If the implementation in 10) is secure, uncomment the following in **device/test
 
 `# Uncomment the following, if the socket-implementation provided by the device is secured.`  
 `#`  
-#IS_SSL="Y"
+`#IS_SSL="Y"`
 
 ##12) (Only applicable for GSM-devices)
 
