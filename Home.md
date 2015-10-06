@@ -48,8 +48,8 @@ Once the **Device-Specific** InstaMsg-interfaces are implemented, both "publishe
 ###1)
 Clone the repository
 
-* `git clone git@github.com:InstaMsg/instamsg-c.git`  
-* `cd instamsg-c`
+`git clone git@github.com:InstaMsg/instamsg-c.git`  
+`cd instamsg-c`
 
 ###2)
 Create a folder for the new-device, in which the **Device-Specific** code will be implemented.  
@@ -108,8 +108,7 @@ But before that, we need a "logger", by which we can track what the binary is do
 
 Two options exist ::
 
-#####5.a)  
-#####File-System-Based Logger
+* File-System-Based Logger
 
 If device chooses to use this, then the device must do the following three sub-steps ::
 
