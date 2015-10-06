@@ -61,9 +61,9 @@ Open the file
 
 and change the following to the compiler that is to be used for compiling-code for this device.
 
-`# Compile-cum-Link command for the platform.`
-`#`
-`COMPILE_COMMAND="gcc "`
+`# Compile-cum-Link command for the platform.`  
+`#`  
+`COMPILE_COMMAND="gcc "`  
 
 Also, if 
 
