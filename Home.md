@@ -1,10 +1,8 @@
-# First Heading
-## First Mini-Heading
+# Purpose
 
-Random Text
+This page lists down the steps to integrate a new device with InstaMsg-Library.
 
-# Second Heading
-text
+# Overview of the architecture
 
-# Third Heading
-## Third Mini-Heading
+* first point
+* second point
