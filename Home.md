@@ -113,11 +113,9 @@ Two options exist ::
 If device chooses to use this, then the device must do the following three sub-steps ::
 
 5.a.i)  
-Implement the following four methods in **device/test_device/instamsg/device_file_system.c**
+Implement (at a minimum) the following three methods in **device/test_device/instamsg/device_file_system.c**
 
 `void connect_underlying_file_system_medium_guaranteed(FileSystem* fs)`  
-
-`int file_system_read(FileSystem *fs, unsigned char* buffer, int len, unsigned char guaranteed)`  
 
 `int file_system_write(FileSystem *fs, unsigned char* buffer, int len)` 
 
@@ -136,5 +134,23 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 
 
-#####b) Serial Logger
+#####5.b) Serial Logger
+
+If device chooses to use this, then the device must implement the following three methods in **device/test_device/instamsg/device_serial_logger.c**
+
+`void init_serial_logger()`  
+
+`int serial_logger_write(unsigned char* buffer, int len)`  
+
+`void release_serial_logger()` 
+
+5.a.ii)  
+Uncomment the following in **device/test_device/instamsg/Makefile**
+
+`# Uncomment the following, if device provides File-System-Implementation.`  
+`#`  
+`#FS_COMMUNICATION_IMPL="Y"`
+
+5.a.iii)  
+From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 
