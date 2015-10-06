@@ -31,6 +31,16 @@ Ultimately, a single-binary would be built, by compiling-and-linking the code of
 
  For example, a device might choose to implement a method *get_modem_serial_number* through a AT-command which responds in an (asynchronous) interrupt-driven manner. This is fine, as long as the **Common** driver/callee code receives the result of *get_modem_serial_number* in a pseudo-synchronous manner.
 
+# Motive
+
+We will add the **Device-Specific** InstaMsg-code for a test_device, and then use this code to create two minimalistic applications titled "publisher" and "subscriber" for this new test_device.
+
+The "publisher" binary will publish MQTT-messages on a particular topic, and the "subscriber" binary will receive these MQTT-messages (after the "subscriber" binary has subscribed to that particular topic on which the "publisher" binary is publishing messages).
+
+Note that the entire application-specific code for "Publisher" and "Subscriber" applications lies in the **Common** section, and so the device-implementor(s) does not need to worry about the application-logic.
+
+Both of "Publisher" and "Subscriber" applications use **Device-Specific** InstaMsg-code. So, once the **Device-Specific** interfaces are implemented, both "Publisher" and "Subscriber" binaries would be compilable for that device (since both "Publisher" and "Subscriber" link to the ***same*** device-specific code.
+
 # Steps
 
 1)  
