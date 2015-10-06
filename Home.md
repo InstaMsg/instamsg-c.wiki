@@ -81,7 +81,7 @@ Also, if the device is an embedded-device, the code would also need to be flashe
 `#`  
 `# For example,`  
 `#`  
-`#`      device_flashing_binary OUT_DIR/instamsg /dev/devID`  
+`#       device_flashing_binary OUT_DIR/instamsg /dev/devID`  
 `#`  
 `#declare -a FINAL_COMMANDS=("command-1" "command-2" "and" "so" "on") `  
 
