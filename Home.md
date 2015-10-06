@@ -108,7 +108,8 @@ But before that, we need a "logger", by which we can track what the binary is do
 
 Two options exist ::
 
-#####5.a) File-System-Based Logger
+#####5.a)  
+#####File-System-Based Logger
 
 If device chooses to use this, then the device must do the following three sub-steps ::
 
@@ -134,7 +135,8 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
 
 
-#####5.b) Serial Logger
+#####5.b)  
+#####Serial Logger
 
 If device chooses to use this, then the device must implement the following three methods in **device/test_device/instamsg/device_serial_logger.c**
 
