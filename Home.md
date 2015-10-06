@@ -79,7 +79,9 @@ Also, if the device is an embedded-device, the code would also need to be flashe
 `# sign or anything), and the main builder-script will take`  
 `# care of that.`  
 `#`  
-`# For example, device_flashing_binary OUT_DIR/instamsg /dev/devID`  
+`# For example,`  
+`#`  
+`#`      device_flashing_binary OUT_DIR/instamsg /dev/devID`  
 `#`  
 `#declare -a FINAL_COMMANDS=("command-1" "command-2" "and" "so" "on") `  
 
