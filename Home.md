@@ -164,21 +164,21 @@ Following logs are obtained ::
 `Publishing message [Test 1] to topic [listener_topic]`  
 `Socket not available at physical layer .. so packet cannot be sent to server.`  
 `Publishing failed, error-code = [-1]`  
-``  
+
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `No result obtained for msgId [1] in the specified period`  
 `Publishing message [Test 2] to topic [listener_topic]`  
 `Socket not available at physical layer .. so packet cannot be sent to server.`  
 `Publishing failed, error-code = [-1]`  
-``  
+
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `No result obtained for msgId [2] in the specified period`  
 `Publishing message [Test 3] to topic [listener_topic]`  
 `Socket not available at physical layer .. so packet cannot be sent to server.`  
 `Publishing failed, error-code = [-1]`  
-``    
+
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `No result obtained for msgId [3] in the specified period`  
@@ -274,7 +274,7 @@ and the following logs are observed in the log-interface of this first-instance 
 `SERVER_LOGS_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/logs],`  
 `FILE_UPLOAD_URL = [/api/beta/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/files]`  
 
-**As is seen, the "subscriber" binary** has successfully subscribed to "listener_topic", and will receive messages whenever someone publishes messages on this "listener_topic".
+**As is seen, the "subscriber" binary has successfully subscribed to "listener_topic", and will receive messages whenever someone publishes messages on this "listener_topic".**
 
 
 ##14)
