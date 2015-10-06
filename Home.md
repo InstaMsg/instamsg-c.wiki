@@ -35,7 +35,7 @@ Ultimately, a single-binary would be built, by compiling-and-linking the code of
 
 * Clone the repository
 
-`    git clone git@github.com:InstaMsg/instamsg-c.git`
-    `cd instamsg-c`
+`git clone git@github.com:InstaMsg/instamsg-c.git`
+`cd instamsg-c`
 
 
