@@ -2,7 +2,7 @@
 ***
 # Purpose
 
-This page lists down the steps to port an existing InstaMsg-application on a new device.
+This page lists down the steps to port an existing InstaMsg-application on a new device.   
 In particular, this page lists down the steps to port following two apps ::
 
 * **publisher**, which publishes MQTT-messages on a topic.
