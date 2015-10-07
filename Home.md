@@ -340,7 +340,7 @@ On **second** instance of the particular test_device, run the **publisher** bina
 
 and the following logs are observed in the log-interface of this second-instance ::
   
-`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].` 
+`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`   
 `Device-UUID :: [TEST-DEVICE:UUID:Key-2]`   
 `Connected successfully to InstaMsg-Server.`    
 `Publishing message [] to topic [instamsg/client/session]`  
