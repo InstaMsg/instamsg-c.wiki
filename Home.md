@@ -257,6 +257,7 @@ On **first** instance of the particular test_device, run the **subscriber** bina
 and the following logs are observed in the log-interface of this first-instance ::
 
 `TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`
 `Connected successfully to InstaMsg-Server.`  
 `Publishing message [] to topic [instamsg/client/session]`  
 `Published successfully.`  
@@ -280,9 +281,11 @@ and the following logs are observed in the log-interface of this first-instance 
 `REBOOT_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/reboot],`  
 `ENABLE_SERVER_LOGGING_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/enableServerLogging],`  
 `SERVER_LOGS_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/logs],`  
-`FILE_UPLOAD_URL = [/api/beta/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/files]`  
+`FILE_UPLOAD_URL = [/api/beta/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/files]`
 
-**As is seen, the "subscriber" binary has successfully subscribed to "listener_topic", and will receive messages whenever someone publishes messages on this "listener_topic".**
+`SUBACK received for msg-id [1]`  
+
+**As is seen, the "subscriber" binary has successfully subscribed to "listener_topic" (confirmed by receipt of SUBACK), and will receive messages whenever someone publishes messages on this "listener_topic".**
 
 
 ##15)
@@ -292,7 +295,8 @@ On **second** instance of the particular test_device, run the **publisher** bina
 
 and the following logs are observed in the log-interface of this second-instance ::
   
-`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].` 
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]` 
 `Connected successfully to InstaMsg-Server.`  
 `Publishing message [] to topic [instamsg/client/session]`  
 `Published successfully.`  
