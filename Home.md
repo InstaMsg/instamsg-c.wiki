@@ -153,8 +153,36 @@ Please refer **device/linux_desktop/instamsg/device_time.c** for example-impleme
 ##7)
 Re-compile the binaries, as per step 4).
 
+
 ##8)
-Now with logger- and timer-interfaces implemented, run the "publisher" binary, as
+Now with logger- and timer-interfaces implemented, run the "subscriber" binary as ::
+
+`./build/subscriber/test_device/instamsg`  
+
+It gives failure logs as below ::
+
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
+`Socket not available at physical layer .. so nothing can be read from socket.`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
+
+
+##9)
+Kill the "subscriber" binary, and similarly  run the "publisher" binary, as
 
 `./build/publisher/test_device/instamsg`
 
@@ -194,31 +222,6 @@ Following logs are obtained ::
 `Socket not available at physical layer .. so packet cannot be sent to server.`  
 `Publishing failed, error-code = [-1]`  
 
-##9)
-Kill the "publisher" binary, and similarly run the "subscriber" binary ::
-
-`./build/subscriber/test_device/instamsg`  
-
-It too gives failure logs as below ::
-
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
 
 ##10)
 As is evident in steps 8) and 9), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
