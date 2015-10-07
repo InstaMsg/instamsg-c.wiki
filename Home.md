@@ -2,7 +2,7 @@
 ***
 # Purpose
 
-This page lists down the steps to integrate a new device with InstaMsg-Library in C.
+This page lists down the steps to port an InstaMsg-application on a new device.
 
 # Overview of the code-architecture
 
