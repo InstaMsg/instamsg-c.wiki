@@ -10,12 +10,14 @@ In particular, this page lists down the steps to port following two apps ::
 
 # Overview of the code-architecture
 
-InstaMsg code is divided into two categories ::
+Every application-code is divided into two categories ::
 
 * **Common** code, which is completely device-agnostic. The device-implementors must not worry of this section.
 
 * **Device-Specific** code, which needs to be implemented per-device.
 
+So, in the process of porting, we will be concerned in implementing the **Device-Specific** code for the device in hand.  
+ 
 Ultimately, a single-binary would be built, by compiling-and-linking the code of both the **Common** and **Device-Specific** sections together.
 
 
