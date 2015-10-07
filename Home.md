@@ -151,7 +151,7 @@ Also, the following methods need to be implemented in **device/test_device/insta
 Please refer **device/linux_desktop/instamsg/device_time.c** for example-implementations.
 
 ##7)
-Lastly, implement the following method in **device/test_Device/instamsg/device_misc.c**
+Lastly, implement the following method in **device/test_device/instamsg/device_misc.c**
 
 `void get_device_uuid(char *buffer, int maxbufferlength)`  
 
@@ -170,8 +170,8 @@ Provision the above two devices, using the corresponding value returned from ste
 
 Let's say, after provisioning, following client-ids are returned ::
 
-* Instance-1 (TEST-DEVICE:UUID:Key-1) ==> d0f52040-a890-11e4-bf6e-404014d5dd81
-* Instance-2 (TEST-DEVICE:UUID:Key-2) ==> 2ebb9430-aa9d-11e4-a4c6-404014d5dd81/files
+* Instance-1 ==> d0f52040-a890-11e4-bf6e-404014d5dd81
+* Instance-2 ==> 2ebb9430-aa9d-11e4-a4c6-404014d5dd81/files
 
 ##9)
 Re-compile the binaries, as per step 4).
@@ -398,4 +398,9 @@ Finally, back to **first** running the **subscriber** instance, we observe that 
 `Test 4`  
 `Test 5`  
 
-Note that intermediate-logs like *Time to play ping-pong with server !!!* and *PINGRESP received... relations are intact !!* will be observed periodically, as this is a heartbeat-mechanism between the device-client and isntamsg-server (via exchange of MQTT-PINGREQ and MQTT-PINGRESP messages).
+Note that following intermediate-logs like 
+
+`Time to play ping-pong with server !!!`  
+`PINGRESP received... relations are intact !!`  
+
+ will be observed periodically, as this is a heartbeat-mechanism between the device-client and instamsg-server (via exchange of MQTT-PINGREQ and MQTT-PINGRESP messages).
