@@ -216,19 +216,19 @@ Kill the "subscriber" binary, and similarly  run the "publisher" binary, as
 
 Following logs are obtained ::
 
-`Device-UUID :: [ATOLL:IMEI:353173063467219]`
-`Socket not available at physical layer .. so nothing can be read from socket.`
-`Publishing message [Test 1] to topic [listener_topic]`
-`Socket not available at physical layer .. so packet cannot be sent to server.`
-`Publishing failed, error-code = [-1]`
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`     
+`Socket not available at physical layer .. so nothing can be read from socket.`      
+`Publishing message [Test 1] to topic [listener_topic]`      
+`Socket not available at physical layer .. so packet cannot be sent to server.`     
+`Publishing failed, error-code = [-1]`       
 
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
-`Device-UUID :: [ATOLL:IMEI:353173063467219]`
-`Socket not available at physical layer .. so nothing can be read from socket.`
-`No result obtained for msgId [1] in the specified period`
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`      
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`      
+`Socket not available at physical layer .. so nothing can be read from socket.`     
+`No result obtained for msgId [1] in the specified period`     
 
-`Publishing message [Test 2] to topic [listener_topic]`
-`Socket not available at physical layer .. so packet cannot be sent to server.`
+`Publishing message [Test 2] to topic [listener_topic]`     
+`Socket not available at physical layer .. so packet cannot be sent to server.`    
 `Publishing failed, error-code = [-1]`    
 
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`   
@@ -236,12 +236,12 @@ Following logs are obtained ::
 `Socket not available at physical layer .. so nothing can be read from socket.`   
 `No result obtained for msgId [2] in the specified period`   
 
-`Publishing message [Test 3] to topic [listener_topic]`    
+`Publishing message [Test 3] to topic [listener_topic]`       
 `Socket not available at physical layer .. so packet cannot be sent to server.`    
 `Publishing failed, error-code = [-1]`    
 
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`      
-`Device-UUID :: [ATOLL:IMEI:353173063467219]`    
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`        
 `Socket not available at physical layer .. so nothing can be read from socket.`    
 `No result obtained for msgId [3] in the specified period`    
 
