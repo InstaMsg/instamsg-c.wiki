@@ -151,10 +151,33 @@ Also, the following methods need to be implemented in **device/test_device/insta
 Please refer **device/linux_desktop/instamsg/device_time.c** for example-implementations.
 
 ##7)
+Lastly, implement the following method in **device/test_Device/instamsg/device_misc.c**
+
+`void get_device_uuid(char *buffer, int maxbufferlength)`  
+
+**The above method must fill in a truly-universally-unique-value for each device.**
+
+Let's say, above method provides the following values for our two instances of test_device ::
+
+* Instance-1 ==> TEST-DEVICE:UUID:Key-1
+* Instance-2 ==> TEST-DEVICE:UUID:Key-2
+
+##8)
+
+Provision the above two devices, using the corresponding value returned from step-7 as the **provisioning-id**. Please refer the following link for provisioning-details ::
+
+`<Insert Provisioning Link here>`
+
+Let's say, after provisioning, following client-ids are returned ::
+
+* Instance-1 (TEST-DEVICE:UUID:Key-1) ==> d0f52040-a890-11e4-bf6e-404014d5dd81
+* Instance-2 (TEST-DEVICE:UUID:Key-2) ==> 2ebb9430-aa9d-11e4-a4c6-404014d5dd81/files
+
+##9)
 Re-compile the binaries, as per step 4).
 
 
-##8)
+##10)
 Now with logger- and timer-interfaces implemented, run the "subscriber" binary as ::
 
 `./build/subscriber/test_device/instamsg`  
@@ -181,7 +204,7 @@ It gives failure logs as below ::
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
 
 
-##9)
+##11)
 Kill the "subscriber" binary, and similarly  run the "publisher" binary, as
 
 `./build/publisher/test_device/instamsg`
@@ -223,8 +246,8 @@ Following logs are obtained ::
 `Publishing failed, error-code = [-1]`  
 
 
-##10)
-As is evident in steps 8) and 9), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
+##12)
+As is evident in steps 10) and 11), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
 
 * `void connect_underlying_socket_medium_try_once(Socket* socket)`  
 * `int socket_read(Socket* socket, unsigned char* buffer, int len, unsigned char guaranteed)`  
@@ -233,15 +256,15 @@ As is evident in steps 8) and 9), there is no connectivity, hence none of the bi
 
 Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
 
-#11)
-If the implementation in 10) is secure, uncomment the following in **device/test_device/instamsg/Makefile**
+#13)
+If the implementation in 12) is secure, uncomment the following in **device/test_device/instamsg/Makefile**
 
 `# Uncomment the following, if the socket-implementation provided `  
 `# by the device is secured.`  
 `#`  
 `#IS_SSL="Y"`
 
-##12) (Only applicable for GSM-devices)
+##14) (Only applicable for GSM-devices)
 
 For GSM devices, additional following things need to be done ::
 
@@ -263,10 +286,10 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 `#`  
 `#IS_GSM_DEVICE="Y"`
 
-##13)
+##15)
 Re-compile the binaries, as per step 4).
 
-##14)
+##16)
 On **first** instance of the particular test_device, run the **subscriber** binary as ::
 
 `./build/subscriber/test_device/instamsg`
@@ -305,7 +328,7 @@ and the following logs are observed in the log-interface of this first-instance 
 **As is seen, the "subscriber" binary has successfully subscribed to "listener_topic" (confirmed by receipt of SUBACK), and will receive messages whenever someone publishes messages on this "listener_topic".**
 
 
-##15)
+##17)
 On **second** instance of the particular test_device, run the **publisher** binary as ::
 
 `./build/publisher/test_device/instamsg`
@@ -360,4 +383,19 @@ and the following logs are observed in the log-interface of this second-instance
 `Published successfully.`  
 
 `PUBACK received for msg-id [8]`  
-`PUBCOMP received for msg-id [8]`  
+`PUBCOMP received for msg-id [8]` 
+
+##18)
+Finally, back to **first** running the **subscriber** instance, we observe that the messages published from **publisher** are received on **subscriber** ::
+
+`Test 1`  
+`Test 2`  
+`Time to play ping-pong with server !!!`  
+
+`PINGRESP received... relations are intact !!`  
+
+`Test 3`  
+`Test 4`  
+`Test 5`  
+
+Note that intermediate-logs like *Time to play ping-pong with server !!!* and *PINGRESP received... relations are intact !!* will be observed periodically, as this is a heartbeat-mechanism between the device-client and isntamsg-server (via exchange of MQTT-PINGREQ and MQTT-PINGRESP messages).
