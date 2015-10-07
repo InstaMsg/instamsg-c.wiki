@@ -160,12 +160,15 @@ Now with logger- and timer-interfaces implemented, run the "publisher" binary, a
 
 Following logs are obtained ::
 
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
-`Publishing message [Test 1] to topic [listener_topic]`  
+`Publishing message [Test 1] to topic [listener_topic]` 
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`   
 `Socket not available at physical layer .. so packet cannot be sent to server.`  
 `Publishing failed, error-code = [-1]`  
 
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `No result obtained for msgId [1] in the specified period`  
 `Publishing message [Test 2] to topic [listener_topic]`  
@@ -173,16 +176,21 @@ Following logs are obtained ::
 `Publishing failed, error-code = [-1]`  
 
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `No result obtained for msgId [2] in the specified period`  
-`Publishing message [Test 3] to topic [listener_topic]`  
+`Publishing message [Test 3] to topic [listener_topic]` 
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`   
 `Socket not available at physical layer .. so packet cannot be sent to server.`  
 `Publishing failed, error-code = [-1]`  
 
+
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `No result obtained for msgId [3] in the specified period`  
-`Publishing message [Test 4] to topic [listener_topic]`  
+`Publishing message [Test 4] to topic [listener_topic]` 
+`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`   
 `Socket not available at physical layer .. so packet cannot be sent to server.`  
 `Publishing failed, error-code = [-1]`  
 
@@ -193,16 +201,22 @@ Kill the "publisher" binary, and similarly run the "subscriber" binary ::
 
 It too gives failure logs as below ::
 
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
 
@@ -257,7 +271,7 @@ On **first** instance of the particular test_device, run the **subscriber** bina
 and the following logs are observed in the log-interface of this first-instance ::
 
 `TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`
+`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Connected successfully to InstaMsg-Server.`  
 `Publishing message [] to topic [instamsg/client/session]`  
 `Published successfully.`  
