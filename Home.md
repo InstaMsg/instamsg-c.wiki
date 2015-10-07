@@ -155,7 +155,7 @@ Lastly, implement the following method in **device/test_device/instamsg/device_m
 
 `void get_device_uuid(char *buffer, int maxbufferlength)`  
 
-**The above method must fill in a truly-universally-unique-value for each device.**
+**The above method must fill in a truly-universally-unique-value for each device in "buffer".**
 
 Let's say, above method provides the following values for our two instances of test_device ::
 
