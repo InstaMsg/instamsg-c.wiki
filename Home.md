@@ -404,3 +404,17 @@ Note that following intermediate-logs like
 `PINGRESP received... relations are intact !!`  
 
  will be observed periodically, as this is a heartbeat-mechanism between the device-client and instamsg-server (via exchange of MQTT-PINGREQ and MQTT-PINGRESP messages).
+
+
+#Conclusion
+
+We have successfully deployed binaries (**publisher** on Instance-1 of test_device, and **subscriber** on Instance-2 of test_device), by simply implementing the following interfaces ::
+
+* Logging-Interface
+* Timing-Interface
+* UUID-generator-Interface
+* Networking-Interface
+
+In general, if we wish to build a binary for application titled **app** for a device titled **device**, simple following command needs to be run ::
+
+`./build_binary.sh app device`  
