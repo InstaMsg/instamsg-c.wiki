@@ -371,7 +371,7 @@ and the following logs are observed in the log-interface of this second-instance
 `PUBCOMP received for msg-id [8]` 
 
 ##18)
-Finally, back to **first** running the **subscriber** instance, we observe that the messages published from **publisher** are received on **subscriber** ::
+Finally, back to **first** instance running the **subscriber**, we observe that the messages published from **publisher** are received on **subscriber** ::
 
 `Test 1`  
 `Test 2`  
