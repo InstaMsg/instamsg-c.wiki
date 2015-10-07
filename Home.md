@@ -336,16 +336,10 @@ and the following logs are observed in the log-interface of this second-instance
   
 `TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`   
 `Device-UUID :: [TEST-DEVICE:UUID:Key-2]`   
-`Connected successfully to InstaMsg-Server.`    
-`Publishing message [] to topic [instamsg/client/session]`  
-`Published successfully.`  
-
-`Publishing message [] to topic [instamsg/client/metadata]`  
-`Published successfully.`  
-
-`Publishing message [] to topic [instamsg/client/signalinfo]`   
-`Published successfully.`  
-
+`Connected successfully to InstaMsg-Server.`   
+`Not publishing empty-message to topic [instamsg/client/session]`   
+`Not publishing empty-message to topic [instamsg/client/metadata]`   
+`Not publishing empty-message to topic [instamsg/client/signalinfo]`   
 `Received client-id from server via PROVACK [2ebb9430-aa9d-11e4-a4c6-404014d5dd81]`  
 
 
