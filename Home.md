@@ -168,10 +168,15 @@ Provision the above two devices, using the corresponding value returned from ste
 
 `<Insert Provisioning Link here>`
 
+Please remember to specifiy the following, while provisioning the client-devices ::
+
+* Instance-1 (provisioning-id = *TEST-DEVICE:UUID:Key-1*) must have *listener_topic* as one of the Sub-topics.
+* Instance-2 (provisioning-id = *TEST-DEVICE:UUID:Key-2*) must have *listener_topic* as one of the Pub-topics.
+
 Let's say, after provisioning, following client-ids are returned ::
 
 * Instance-1 ==> d0f52040-a890-11e4-bf6e-404014d5dd81
-* Instance-2 ==> 2ebb9430-aa9d-11e4-a4c6-404014d5dd81/files
+* Instance-2 ==> 2ebb9430-aa9d-11e4-a4c6-404014d5dd81
 
 ##9)
 Re-compile the binaries, as per step 4).
