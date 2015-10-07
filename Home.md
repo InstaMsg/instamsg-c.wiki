@@ -6,7 +6,7 @@ This page lists down the steps to port an existing InstaMsg-application on a new
 In particular, this page lists down the steps to port following two apps ::
 
 * **publisher**, which publishes MQTT-messages on a topic.
-* **subscriber**, which subscribes on the same topic, and receives the messages whenevr **publisher** publishes MQTT-messages on that topic.
+* **subscriber**, which subscribes on the same topic, and receives the messages whenever **publisher** publishes MQTT-messages on that topic.
 
 # Overview of the code-architecture
 
