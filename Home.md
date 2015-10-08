@@ -14,7 +14,13 @@ Every application-code is divided into two categories ::
 
 * **Common** code, which is completely device-agnostic. The device-implementors must not worry of this section.
 
-* **Device-Specific** code, which needs to be implemented per-device.
+* **Device-Specific** code, which needs to be implemented per-device.    
+  This code is primarily concerned with the following interface-implementations ::
+** **Network/Socket functionality**, that allows the device to connect to the Internet.
+** **Logging functiality**, that helps us track what the binary is doing :)
+** **Timing functionality** (mainly providing a minimal delay-method)
+
+As is obvious, above functionalities are very device-specific, and thus (obviously) there can be no one code for the above interfaces that runs on all devices.
 
 So, in the process of porting, we will be concerned in implementing the **Device-Specific** code for the device in hand.  
  
