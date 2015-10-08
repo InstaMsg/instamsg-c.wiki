@@ -12,14 +12,14 @@ In particular, this page lists down the steps to port following two apps ::
 
 Every application-code is divided into two categories ::
 
-* **Common** code, which is completely device-agnostic. 
+* **Common** code, which is completely device-agnostic.     
     The device-implementors must not worry of this section.
 
-* **Device-Specific** code, which needs to be implemented per-device.
-    This code is primarily concerned with the following interface-implementations ::
-** **Network/Socket functionality**, that allows the device to connect to the Internet.
-** **Logging functiality**, that helps us track what the binary is doing :)
-** **Timing functionality** (mainly providing a minimal delay-method)
+* **Device-Specific** code, which needs to be implemented per-device.      
+    This code is primarily concerned with the following interface-implementations      
+    * **Network/Socket functionality**, that allows the device to connect to the Internet.       
+    * **Logging functiality**, that helps us track what the binary is doing :)     
+    * **Timing functionality** (mainly providing a minimal delay-method)
 
 As is obvious, above functionalities are very device-specific, and thus (obviously) there can be no one code for the above interfaces that runs on all devices.
 
