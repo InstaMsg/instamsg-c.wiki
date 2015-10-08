@@ -21,13 +21,13 @@ Every application-code is divided into two categories ::
     * **Logging functiality**, that helps us track what the binary is doing :)     
     * **Timing functionality** (mainly providing a minimal delay-method)
 
-As is obvious, above functionalities are very device-specific, and thus (obviously) there can be no one code for the above interfaces that runs on all devices.
+    As is obvious, above functionalities are very device-specific, and thus (obviously) there can be no one code for the above interfaces that runs on all devices.
 
-For example, some devices might have a SIM-card-based-GPRS-interface to connect to Internet, while some might have a vanilla wifi-module embedded on the SOC.    
+    For example, some devices might have a SIM-card-based-GPRS-interface to connect to Internet, while some might have a vanilla wifi-module embedded on the SOC.    
 
-Some devices might possess a full-fledged file-system built-in, while some might only possess the luxury of a UART-based-serial-logger.     
+    Some devices might possess a full-fledged file-system built-in, while some might only possess the luxury of a UART-based-serial-logger.     
 
-Nearly every device (at least in the embedded-world) has its own unique way to provide timing-functionalities.
+    Nearly every device (at least in the embedded-world) has its own unique way to provide timing-functionalities.
 
 So, all in all, in the process of porting, we will be concerned in implementing the **Device-Specific** code for the device in hand.  
  
