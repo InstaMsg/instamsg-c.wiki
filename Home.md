@@ -194,7 +194,7 @@ Re-compile the binaries, as per step 4).
 ##10)
 Now with logger- and timer-interfaces implemented, run the "subscriber" binary as ::
 
-`./build/subscriber/test_device/instamsg`  
+`./build/subscriber/test_device/instamsg listener_topic`  
 
 It gives failure logs as below ::
 
@@ -221,7 +221,7 @@ It gives failure logs as below ::
 ##11)
 Kill the "subscriber" binary, and similarly  run the "publisher" binary, as
 
-`./build/publisher/test_device/instamsg`
+`./build/publisher/test_device/instamsg listener_topic`
 
 Following logs are obtained ::
 
@@ -302,7 +302,7 @@ Re-compile the binaries, as per step 4).
 ##16)
 On **first** instance of the particular test_device, run the **subscriber** binary as ::
 
-`./build/subscriber/test_device/instamsg`
+`./build/subscriber/test_device/instamsg listener_topic`
 
 and the following logs are observed in the log-interface of this first-instance ::
 
@@ -335,7 +335,7 @@ and the following logs are observed in the log-interface of this first-instance 
 ##17)
 On **second** instance of the particular test_device, run the **publisher** binary as ::
 
-`./build/publisher/test_device/instamsg`
+`./build/publisher/test_device/instamsg listener_topic`
 
 and the following logs are observed in the log-interface of this second-instance ::
   
