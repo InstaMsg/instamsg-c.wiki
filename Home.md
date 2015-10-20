@@ -128,7 +128,7 @@ Implement (at a minimum) the following three methods in **device/test_device/ins
 * `int file_system_write(FileSystem *fs, unsigned char* buffer, int len)` 
 * `void release_underlying_file_system_medium_guaranteed(FileSystem* fs)` 
 
-Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.h** for implementation-example of the above 4 methods.
+Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.h** for implementation-example of the above 3 methods.
 
 b)  
 Uncomment the following in **device/test_device/instamsg/Makefile**
