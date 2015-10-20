@@ -8,6 +8,8 @@ In particular, this page lists down the steps to port following two apps ::
 * **publisher**, which publishes MQTT-messages on a topic.
 * **subscriber**, which subscribes on the same topic, and receives the messages whenever **publisher** publishes MQTT-messages on that topic.
 
+![](https://drive.google.com/open?id=0B7AGc0Q4gxlddllwR0l2VFRDR1U)
+
 During the process of porting the above, the InstaMsg-Kernel would be prepared.
 Thereafter, the same InstaMsg-Kernel code would be usable by any app. 
 
