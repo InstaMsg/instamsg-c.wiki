@@ -8,6 +8,11 @@ In particular, this page lists down the steps to port following two apps ::
 * **publisher**, which publishes MQTT-messages on a topic.
 * **subscriber**, which subscribes on the same topic, and receives the messages whenever **publisher** publishes MQTT-messages on that topic.
 
+During the process of porting this (first app), the InstaMsg-Kernel would be prepared.
+Thereafter, the same InstaMsg-Kernel code would be usable by any app. 
+
+In other words, after this (first) app is successfully ported, none of the other apps need to worry about implementing the device-specific InstaMsg-Kernel code.
+
 # Overview of the code-architecture
 
 Every application-code is divided into two categories ::
