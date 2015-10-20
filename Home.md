@@ -13,6 +13,18 @@ Thereafter, the same InstaMsg-Kernel code would be usable by any app.
 
 In other words, after we have successfully completed the above "Hello World" device-communication-scenario, none of the other apps need to worry about implementing the device-specific InstaMsg-Kernel code.
 
+In general, if we wish to build a binary for application titled **app** for a device titled **device**, simple following command needs to be run
+
+`./build_binary.sh app device`
+
+There is a many-to-many correspondence between **app** and **device**.
+That is,
+
+* An **app** once written can be made to run on any **device**.
+* Once the **device** specific InstaMsg-Kernel code is written, it can run any business-logic of any **app**
+
+So, in the process of porting our first "Hello World", we are completing the **device** part (for the device in hand) of the apps-devices ecosystem.
+
 # Overview of the code-architecture
 
 Every application-code is divided into two categories ::
@@ -418,6 +430,4 @@ We have successfully deployed binaries (**publisher** on Instance-1 of test_devi
 * UUID-generator-Interface
 * Networking-Interface
 
-In general, if we wish to build a binary for application titled **app** for a device titled **device**, simple following command needs to be run
-
-`./build_binary.sh app device`  
+  
