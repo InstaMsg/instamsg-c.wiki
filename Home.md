@@ -8,8 +8,6 @@ In particular, this page lists down the steps to port following two apps ::
 * **publisher**, which publishes MQTT-messages on a topic.
 * **subscriber**, which subscribes on the same topic, and receives the messages whenever **publisher** publishes MQTT-messages on that topic.
 
-![](https://drive.google.com/open?id=0B7AGc0Q4gxlddllwR0l2VFRDR1U)
-
 During the process of porting the above, the InstaMsg-Kernel would be prepared.
 Thereafter, the same InstaMsg-Kernel code would be usable by any app. 
 
@@ -219,22 +217,22 @@ It gives failure logs as below ::
 
 `Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
 `Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
 `Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
 `Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
 `Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
 `Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`
 
 
 ##11)
@@ -250,7 +248,7 @@ Following logs are obtained ::
 `Socket not available at physical layer .. so packet cannot be sent to server.`     
 `Publishing failed, error-code = [-1]`       
 
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`      
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`      
 `Device-UUID :: [TEST-DEVICE:UUID:Key-2]`      
 `Socket not available at physical layer .. so nothing can be read from socket.`     
 `No result obtained for msgId [1] in the specified period`     
@@ -259,7 +257,7 @@ Following logs are obtained ::
 `Socket not available at physical layer .. so packet cannot be sent to server.`    
 `Publishing failed, error-code = [-1]`    
 
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`   
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`   
 `Device-UUID :: [ATOLL:IMEI:353173063467219]`    
 `Socket not available at physical layer .. so nothing can be read from socket.`   
 `No result obtained for msgId [2] in the specified period`   
@@ -268,7 +266,7 @@ Following logs are obtained ::
 `Socket not available at physical layer .. so packet cannot be sent to server.`    
 `Publishing failed, error-code = [-1]`    
 
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [test.ioeye.com], PORT = [1883].`      
+`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`      
 `Device-UUID :: [TEST-DEVICE:UUID:Key-2]`        
 `Socket not available at physical layer .. so nothing can be read from socket.`    
 `No result obtained for msgId [3] in the specified period`    
@@ -325,7 +323,7 @@ On **first** instance of the particular test_device, run the **subscriber** bina
 
 and the following logs are observed in the log-interface of this first-instance ::
 
-`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`  
+`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
 `Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
 `Connected successfully to InstaMsg-Server.`   
 `Not publishing empty-message to topic [instamsg/client/session]`   
@@ -358,7 +356,7 @@ On **second** instance of the particular test_device, run the **publisher** bina
 
 and the following logs are observed in the log-interface of this second-instance ::
   
-`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [test.ioeye.com], PORT = [1883].`   
+`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [platform.instamsg.io], PORT = [1883].`   
 `Device-UUID :: [TEST-DEVICE:UUID:Key-2]`   
 `Connected successfully to InstaMsg-Server.`   
 `Not publishing empty-message to topic [instamsg/client/session]`   
