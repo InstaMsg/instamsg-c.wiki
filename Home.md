@@ -192,7 +192,7 @@ Let's say, above method provides the following values for our two instances of t
 
 Provision the above two devices, using the corresponding value returned from step-7 as the **provisioning-id**. Please refer the following link for provisioning-details ::
 
-`https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing`
+[Provisioning Device On InstaMsg-Server](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing)
 
 Please remember to specifiy the following, while provisioning the client-devices ::
 
