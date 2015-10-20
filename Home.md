@@ -23,7 +23,7 @@ That is,
 * An **app** once written can be made to run on any **device**.
 * Once the **device** specific InstaMsg-Kernel code is written, it can run any business-logic of any **app**
 
-So, in the process of porting our first "Hello World", we are completing the **device** part (for the device in hand) of the apps-devices ecosystem.
+So, in the process of porting our "Hello World", we are completing the **device** part (for the device in hand) of the apps-devices ecosystem.
 
 # Overview of the code-architecture
 
