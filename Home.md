@@ -433,6 +433,6 @@ We have successfully deployed binaries (**publisher** on Instance-1 of test_devi
 
 #User-APIs
 
-* [Messaging-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L139)
+* [Messaging-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L126)
 * [Log-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/log.h#L30)
 
