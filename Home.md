@@ -432,7 +432,7 @@ We have successfully deployed binaries (**publisher** on Instance-1 of test_devi
 
 #Optional-Kernel-APIs
 
-* Config-APs
+### Config-APs
 
 These APIs are required, if we wish to control certain configurations from the InstaMsg-Server.    
 Following methods need to be implemented in **device/test_device/instamsg/device_config.c**, for the configurations to be "editable from server"
