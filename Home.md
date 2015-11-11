@@ -449,4 +449,5 @@ Please refer **device/linux_desktop/instamsg/device_config.c** for example-imple
 * [Messaging-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L126)
 * [Log-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/log.h#L30)
 * [Config-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/config.h#L29)
+Please note for this to work, the [kernel-config-APIs](https://github.com/InstaMsg/instamsg-c/wiki#config-apis) must be implemented first (just one-time-process, as with every other InstaMsg-Kernel-API).
 
