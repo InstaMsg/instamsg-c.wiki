@@ -437,10 +437,10 @@ We have successfully deployed binaries (**publisher** on Instance-1 of test_devi
 These APIs are required, if we wish to control certain configurations from the InstaMsg-Server.
 Following methods need to be implemented in **device/test_device/instamsg/device_config.c**, for the configurations to be "editable from server"
 
-`void init_config()`
-`int get_config_value_from_persistent_storage(const char *key, char *buffer, int maxBufferLength)`
-`int save_config_value_on_persistent_storage(const char *key, const char *value)`
-`int delete_config_value_from_persistent_storage(const char *key)`
+`void init_config()`    
+`int get_config_value_from_persistent_storage(const char *key, char *buffer, int maxBufferLength)`      
+`int save_config_value_on_persistent_storage(const char *key, const char *value)`     
+`int delete_config_value_from_persistent_storage(const char *key)`    
 
 Please refer **device/linux_desktop/instamsg/device_config.c** for example-implementations.
 
