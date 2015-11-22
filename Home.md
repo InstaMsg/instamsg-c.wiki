@@ -116,7 +116,12 @@ Also, if the device is an embedded-device, the code would also need to be flashe
 `#`  
 `#declare -a FINAL_COMMANDS=("command-1" "command-2" "and" "so" "on") `  
 
-##4)  
+##4)
+Choose the implementation of "sg_sprintf", by defining the proper value in **device/test_device/instamsg/device_defines.h**
+
+The default implementation (built-in into InstaMsg) can be seen in **device/stub/instamsg/device_defines.h**. A device-specific implementation-reference has been defined **device/linux_desktop/instamsg/device_defines.h**
+
+##5)  
 Next, run the following two commands, which compile the "publisher" and "subscriber" binaries for test_device.  
 
 Both these commands must run successfully without any errors. If not, the file **device/test_device/instamsg/Makefile** needs to be re-examined and modified accordingly.  
@@ -126,7 +131,7 @@ Both these commands must run successfully without any errors. If not, the file *
 `./build_binary.sh publisher test_device`  
 `./build_binary.sh subscriber test_device`
 
-##5)  
+##6)  
 Now, that the binaries are compiled, we must run them.
 But before that, we need a "logger", by which we can track what the binary is doing.
 
@@ -166,7 +171,7 @@ If device chooses to use this, then the device must implement the following thre
 * `int serial_logger_write(unsigned char* buffer, int len)`  
 * `void release_serial_logger()` 
 
-##6)
+##7)
 Also, the following methods need to be implemented in **device/test_device/instamsg/device_time.c**, else the binaries will crash due to not-available timer-functions.
 
 * `void init_global_timer()`  
@@ -176,7 +181,7 @@ Also, the following methods need to be implemented in **device/test_device/insta
 
 Please refer **device/linux_desktop/instamsg/device_time.c** for example-implementations.
 
-##7)
+##8)
 Lastly, implement the following method in **device/test_device/instamsg/device_misc.c**
 
 `void get_device_uuid(char *buffer, int maxbufferlength)`  
@@ -188,7 +193,7 @@ Let's say, above method provides the following values for our two instances of t
 * Instance-1 ==> TEST-DEVICE:UUID:Key-1
 * Instance-2 ==> TEST-DEVICE:UUID:Key-2
 
-##8)
+##9)
 
 Provision the above two devices, using the corresponding value returned from step-7 as the **provisioning-id**. Please refer the following link for provisioning-details ::
 
@@ -204,11 +209,11 @@ Let's say, after provisioning, following client-ids are returned ::
 * Instance-1 ==> d0f52040-a890-11e4-bf6e-404014d5dd81
 * Instance-2 ==> 2ebb9430-aa9d-11e4-a4c6-404014d5dd81
 
-##9)
+##10)
 Re-compile the binaries, as per step 4).
 
 
-##10)
+##11)
 Now with logger- and timer-interfaces implemented, run the "subscriber" binary as ::
 
 `./build/subscriber/test_device/instamsg`  
@@ -235,7 +240,7 @@ It gives failure logs as below ::
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`
 
 
-##11)
+##12)
 Kill the "subscriber" binary, and similarly  run the "publisher" binary, as
 
 `./build/publisher/test_device/instamsg`
@@ -273,7 +278,7 @@ Following logs are obtained ::
 
 
 
-##12)
+##13)
 As is evident in steps 10) and 11), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
 
 * `void connect_underlying_socket_medium_try_once(Socket* socket)`  
@@ -283,7 +288,7 @@ As is evident in steps 10) and 11), there is no connectivity, hence none of the 
 
 Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
 
-#13)
+#14)
 If the implementation in 12) is secure, uncomment the following in **device/test_device/instamsg/Makefile**
 
 `# Uncomment the following, if the socket-implementation provided `  
@@ -291,7 +296,7 @@ If the implementation in 12) is secure, uncomment the following in **device/test
 `#`  
 `#IS_SSL="Y"`
 
-##14) (Only applicable for GSM-devices)
+##15) (Only applicable for GSM-devices)
 
 For GSM devices, additional following things need to be done ::
 
@@ -313,10 +318,10 @@ Uncomment the following in **device/test_device/instamsg/Makefile**
 `#`  
 `#IS_GSM_DEVICE="Y"`
 
-##15)
+##16)
 Re-compile the binaries, as per step 4).
 
-##16)
+##17)
 On **first** instance of the particular test_device, run the **subscriber** binary as ::
 
 `./build/subscriber/test_device/instamsg`
@@ -349,7 +354,7 @@ and the following logs are observed in the log-interface of this first-instance 
 **As is seen, the "subscriber" binary has successfully subscribed to "listener_topic" (confirmed by receipt of SUBACK), and will receive messages whenever someone publishes messages on this "listener_topic".**
 
 
-##17)
+##18)
 On **second** instance of the particular test_device, run the **publisher** binary as ::
 
 `./build/publisher/test_device/instamsg`
@@ -400,7 +405,7 @@ and the following logs are observed in the log-interface of this second-instance
 `PUBACK received for msg-id [8]`  
 `PUBCOMP received for msg-id [8]` 
 
-##18)
+##19)
 Finally, back to **first** instance running the **subscriber**, we observe that the messages published from **publisher** are received on **subscriber** ::
 
 `Test 1`  
