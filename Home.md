@@ -428,7 +428,7 @@ Note that following intermediate-logs like
 
 #Conclusion
 
-We have successfully deployed binaries (**publisher** on Instance-1 of test_device, and **subscriber** on Instance-2 of test_device), by simply implementing the following interfaces
+We have successfully deployed binaries (**subscriber** on Instance-1 of test_device, and **publisher** on Instance-2 of test_device), by simply implementing the following interfaces
 
 * Logging-Interface
 * Timing-Interface
