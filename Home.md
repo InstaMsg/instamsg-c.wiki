@@ -458,3 +458,16 @@ Please refer **device/linux_desktop/instamsg/device_config.c** for example-imple
 * [Config-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/config.h#L29)  
 Please note for this to work, the [kernel-config-APIs](https://github.com/InstaMsg/instamsg-c/wiki#config-apis) must be implemented first (just one-time-process, as with every other InstaMsg-Kernel-API).
 
+#Writing new-application
+
+With the InstaMsg-Kernel APIs implemented as part of the above publisher/subscriber binary, new application can be simply written by calling the following method ::
+
+[Application-Starter-Method](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L474)  
+
+
+Kindly view following sample applications bundled with InstaMsg.
+In particular, these applications work best in pairs ::
+
+* [Publisher](https://github.com/InstaMsg/instamsg-c/blob/master/common/apps/publisher/main.c) and [Subscriber](https://github.com/InstaMsg/instamsg-c/blob/master/common/apps/subscriber/main.c)
+* [One-To-One Initiator](https://github.com/InstaMsg/instamsg-c/blob/master/common/apps/one_to_one_initiator/main.c) and [Listener](https://github.com/InstaMsg/instamsg-c/blob/master/common/apps/subscriber/main.c)
+
