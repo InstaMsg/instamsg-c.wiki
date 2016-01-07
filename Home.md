@@ -453,7 +453,7 @@ Please refer **device/linux_desktop/instamsg/device_config.c** for example-imple
 
 #User-APIs
 
-* [Messaging-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L122)  
+* [Messaging-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L134)  
 
 * [Log-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/log.h#L33)   
 
