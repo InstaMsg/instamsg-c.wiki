@@ -464,7 +464,7 @@ Please note for this to work, the [kernel-config-APIs](https://github.com/InstaM
 
 With the InstaMsg-Kernel APIs implemented as part of the above publisher/subscriber binary, new application can be simply written by calling the following method ::
 
-[Application-Starter-Method](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L474)  
+[Application-Starter-Method](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L495)  
 
 
 Kindly view following sample applications bundled with InstaMsg.
