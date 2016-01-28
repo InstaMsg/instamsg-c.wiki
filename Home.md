@@ -155,11 +155,11 @@ Implement (at a minimum) the following three methods in **device/test_device/ins
 Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.h** for implementation-example of the above 3 methods.
 
 b)  
-Uncomment the following in **device/test_device/instamsg/Makefile**
+Change the following in **device/test_device/instamsg/device_defines.h** from
 
-`# Uncomment the following, if device provides File-System-Implementation.`  
-`#`  
-`#FS_COMMUNICATION_IMPL="Y"`
+`#define FILE_SYSTEM_ENABLED         0`  
+to  
+`#define FILE_SYSTEM_ENABLED         1`
 
 c)  
 From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
