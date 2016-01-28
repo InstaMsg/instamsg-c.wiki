@@ -281,7 +281,7 @@ Following logs are obtained ::
 
 
 ##13)
-As is evident in steps 10) and 11), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
+As is evident in steps 11) and 12), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
 
 * `void connect_underlying_socket_medium_try_once(Socket* socket)`  
 * `int socket_read(Socket* socket, unsigned char* buffer, int len, unsigned char guaranteed)`  
@@ -305,7 +305,7 @@ Implement the following method in **device/test_device/instamsg/device_socket.c*
 
 `void get_latest_sms_containing_substring(Socket *socket, char *buffer, const char *substring)`
 
-change the following in **device/test_device/instamsg/device_defines.h** from
+Change the following in **device/test_device/instamsg/device_defines.h** from
 
 `#define GSM_INTERFACE_ENABLED         0`  
 to  
