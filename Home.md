@@ -291,12 +291,11 @@ As is evident in steps 10) and 11), there is no connectivity, hence none of the 
 Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
 
 #14)
-If the implementation in 12) is secure, uncomment the following in **device/test_device/instamsg/Makefile**
+If the implementation in 13) is secure, change the following in **device/test_device/instamsg/device_defines.h** from
 
-`# Uncomment the following, if the socket-implementation provided `  
-`# by the device is secured.`  
-`#`  
-`#IS_SSL="Y"`
+`#define SSL_ENABLED         0`  
+to  
+`#define SSL_ENABLED         1`
 
 ##15) (Only applicable for GSM-devices)
 
@@ -306,19 +305,11 @@ Implement the following method in **device/test_device/instamsg/device_socket.c*
 
 `void get_latest_sms_containing_substring(Socket *socket, char *buffer, const char *substring)`
 
-Uncomment the following in **device/test_device/instamsg/Makefile**
+change the following in **device/test_device/instamsg/device_defines.h** from
 
-`# Uncomment the following, if device is a GSM-device.`  
-`# Uncommenting this, causes the device to wait for a SMS`  
-`# from the InstaMsg-server, containing the following params ::`  
-`#`  
-`#       APN`  
-`#       APN-Username`  
-`#       APN-Password`  
-`#`  
-`# Above parameters are required to make a connection to the Mobile-APN.`  
-`#`  
-`#IS_GSM_DEVICE="Y"`
+`#define GSM_INTERFACE_ENABLED         0`  
+to  
+`#define GSM_INTERFACE_ENABLED         1`
 
 ##16)
 Re-compile the binaries, as per step 4).
