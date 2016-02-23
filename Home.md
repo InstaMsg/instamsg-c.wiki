@@ -183,7 +183,18 @@ Also, the following methods need to be implemented in **device/test_device/insta
 
 Please refer **device/linux_desktop/instamsg/device_time.c** for example-implementations.
 
+
 ##8)
+Also, the following methods need to be implemented in **device/test_device/instamsg/device_config.c**. This is required because the device needs to store certain secret-information, for it to enable to connect to the InstaMsg-Server.
+
+* `void init_config()`  
+* `int get_config_value_from_persistent_storage(const char *key, char *buffer, int maxBufferLength)`  
+* `int save_config_value_on_persistent_storage(const char *key, const char *value)`  
+* `int delete_config_value_from_persistent_storage(const char *key)`
+
+Please refer **device/linux_desktop/instamsg/device_config.c** for example-implementations.
+
+##9)
 Lastly, implement the following method in **device/test_device/instamsg/device_misc.c**
 
 `void get_device_uuid(char *buffer, int maxbufferlength)`  
@@ -195,7 +206,7 @@ Let's say, above method provides the following values for our two instances of t
 * Instance-1 ==> TEST-DEVICE:UUID:Key-1
 * Instance-2 ==> TEST-DEVICE:UUID:Key-2
 
-##9)
+##10)
 
 Provision the above two devices, using the corresponding value returned from step-7 as the **provisioning-id**. Please refer the following link for provisioning-details ::
 
@@ -211,11 +222,11 @@ Let's say, after provisioning, following client-ids are returned ::
 * Instance-1 ==> d0f52040-a890-11e4-bf6e-404014d5dd81
 * Instance-2 ==> 2ebb9430-aa9d-11e4-a4c6-404014d5dd81
 
-##10)
+##11)
 Re-compile the binaries, as per step 4).
 
 
-##11)
+##12)
 Now with logger- and timer-interfaces implemented, run the "subscriber" binary as ::
 
 `./build/subscriber/test_device/instamsg`  
@@ -242,7 +253,7 @@ It gives failure logs as below ::
 `COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`
 
 
-##12)
+##13)
 Kill the "subscriber" binary, and similarly  run the "publisher" binary, as
 
 `./build/publisher/test_device/instamsg`
@@ -280,7 +291,7 @@ Following logs are obtained ::
 
 
 
-##13)
+##14)
 As is evident in steps 11) and 12), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
 
 * `void connect_underlying_socket_medium_try_once(Socket* socket)`  
@@ -290,14 +301,14 @@ As is evident in steps 11) and 12), there is no connectivity, hence none of the 
 
 Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
 
-#14)
+#15)
 If the implementation in 13) is secure, change the following in **device/test_device/instamsg/device_defines.h** from
 
 `#define SSL_ENABLED         0`  
 to  
 `#define SSL_ENABLED         1`
 
-##15) (Only applicable for GSM-devices)
+##16) (Only applicable for GSM-devices)
 
 For GSM devices, additional following things need to be done ::
 
@@ -311,10 +322,10 @@ Change the following in **device/test_device/instamsg/device_defines.h** from
 to  
 `#define GSM_INTERFACE_ENABLED         1`
 
-##16)
+##17)
 Re-compile the binaries, as per step 4).
 
-##17)
+##18)
 On **first** instance of the particular test_device, run the **subscriber** binary as ::
 
 `./build/subscriber/test_device/instamsg`
@@ -347,7 +358,7 @@ and the following logs are observed in the log-interface of this first-instance 
 **As is seen, the "subscriber" binary has successfully subscribed to "listener_topic" (confirmed by receipt of SUBACK), and will receive messages whenever someone publishes messages on this "listener_topic".**
 
 
-##18)
+##19)
 On **second** instance of the particular test_device, run the **publisher** binary as ::
 
 `./build/publisher/test_device/instamsg`
@@ -398,7 +409,7 @@ and the following logs are observed in the log-interface of this second-instance
 `PUBACK received for msg-id [8]`  
 `PUBCOMP received for msg-id [8]` 
 
-##19)
+##20)
 Finally, back to **first** instance running the **subscriber**, we observe that the messages published from **publisher** are received on **subscriber** ::
 
 `Test 1`  
