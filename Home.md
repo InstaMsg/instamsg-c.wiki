@@ -302,7 +302,7 @@ As is evident in steps 11) and 12), there is no connectivity, hence none of the 
 Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
 
 #15)
-If the implementation in 13) is secure, change the following in **device/test_device/instamsg/device_defines.h** from
+If the implementation in 14) is secure, change the following in **device/test_device/instamsg/device_defines.h** from
 
 `#define SSL_ENABLED         0`  
 to  
