@@ -123,6 +123,8 @@ Choose the implementation of "sg_sprintf", by defining the proper value in **dev
 
 The default implementation (built-in into InstaMsg) can be seen in **device/stub/instamsg/device_defines.h**. A device-specific implementation-reference has been defined **device/linux_desktop/instamsg/device_defines.h**
 
+Also, define other values as appropriate to the platform, in **device/test_device/instamsg/device_defines.h**.
+
 ##5)  
 Next, run the following two commands, which compile the "publisher" and "subscriber" binaries for test_device.  
 
