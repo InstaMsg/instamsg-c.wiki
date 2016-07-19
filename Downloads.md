@@ -62,7 +62,7 @@ Running logs may be seen at **/home/sensegrow/instamsg.log** on the device-termi
 
 
 
-# Raspberry-Pi 2
+# Raspbian, on Raspberry-Pi 2
 
 ###1)
 Provision the device on the InstaMsg-Server, as per
