@@ -9,8 +9,8 @@ This page contains the steps to quickly deploy the pre-compiled binaries, and ge
 ###1)
 Run the following commands ::
 
-**git clone https://github.com/InstaMsg/instamsg-c.git**      
-**cd setups/ubuntu_32_bit_intel_processor_laptop/**
+**git clone https://github.com/InstaMsg/instamsg-c.git**          
+**cd setups/ubuntu_32_bit_intel_processor_laptop/**      
 **sh setup.sh**
 
 ###2)
