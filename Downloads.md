@@ -11,7 +11,7 @@ Run the following commands ::
 
 **git clone https://github.com/InstaMsg/instamsg-c.git**          
 **cd setups/ubuntu_32_bit_intel_processor_laptop/**      
-**sh setup.sh**
+**sh setup.sh publisher**
 
 ###2)
 Add the following entries in cron for the root-user
