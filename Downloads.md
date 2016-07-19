@@ -33,7 +33,7 @@ Please enter the MAC-Address of "eth0" interface in **Provisioning-Id** field, a
 Run the following commands ::
 
 **git clone https://github.com/InstaMsg/instamsg-c.git**          
-**cd setups/ubuntu_32_bit_intel_processor_laptop/**      
+**cd instamsg-c/setups/ubuntu_32_bit_intel_processor_laptop/**      
 
 ###3)
 For **publisher** binary, run the command
