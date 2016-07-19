@@ -1,6 +1,11 @@
 # Purpose
 
-This page contains the steps to quickly deploy the pre-compiled binaries, and get up and running with the InstaMsg-Server. (The details for compiling the binaries for a new platform are at [Home](https://github.com/InstaMsg/instamsg-c/wiki))
+This page contains the steps to quickly deploy the pre-compiled binaries, and get up and running with the InstaMsg-Server.  
+    
+(The details for compiling the binaries for a new platform are at [Home](https://github.com/InstaMsg/instamsg-c/wiki))
+
+Also, please note that to see the pub-sub feature running end-to-end, one each of **publisher** and **subscriber** binaries must be installed on two independent dedicated machines.
+
 
 # 32-bit Ubuntu, on 32-bit Intel Processor
 
