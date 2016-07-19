@@ -2,7 +2,7 @@
 
 This page contains the steps to quickly deploy the pre-compiled binaries to demonstrate pub-sub feature, and get up and running with the InstaMsg-Server.  
     
-(The details for compiling the binaries for a new platform are [here](https://github.com/InstaMsg/instamsg-c/wiki))
+
 
 Please note the following ::
 
@@ -13,6 +13,11 @@ To see the pub-sub feature running end-to-end, one each of **publisher** and **s
 The machines for **publisher** and **subscriber** need not be of the same type. For eg, **publisher** might be on a machine with Ubuntu, while **subscriber** might be on a Raspberry-Pi machine.
 
 The important thing is that the devices must be created on the InstaMsg-Server in the same **Account** ==> **App** ==> **Tenant**. As long as this holds true, messaging would work in a device-type-agnostic manner.
+
+##c)
+(The details for compiling the binaries for a new platform are [here](https://github.com/InstaMsg/instamsg-c/wiki))
+
+
 
 
 # 32-bit Ubuntu, on 32-bit Intel Processor
