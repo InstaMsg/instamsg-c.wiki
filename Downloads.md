@@ -7,3 +7,6 @@ This page contains the steps to quickly deploy the pre-compiled binaries, and ge
 ## Publisher
 
 ###1)
+Run the following commands ::
+
+*https://github.com/InstaMsg/instamsg-c.git*
