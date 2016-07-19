@@ -53,7 +53,7 @@ Add the following entries in cron for the root-user (if not already)
 */30  * * * * echo > /home/sensegrow/instamsg.log
 
 ###5)
-Wait, about a minute.  
+Wait, about 3 minutes.  
 Thereafter, the device must come online on the InstaMsg-Server.    
 
 ##6)
