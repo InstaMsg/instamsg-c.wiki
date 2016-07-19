@@ -94,7 +94,7 @@ Add the following entries in cron for the root-user (if not already)
 */30  * * * * echo > /home/sensegrow/instamsg.log
 
 ###5)
-Device will restart at least once. Wait for about 5 minutes for the device to stablize.
+Device will restart at least once. Wait for about 5 minutes for the device to stablize.      
 Thereafter, the device must come online on the InstaMsg-Server.    
 
 ##6)
