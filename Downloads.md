@@ -58,3 +58,44 @@ Thereafter, the device must come online on the InstaMsg-Server.
 
 ##6)
 Running logs may be seen at **/home/sensegrow/instamsg.log** on the device-terminal.
+
+
+
+
+# Raspberry-Pi 2
+
+###1)
+Provision the device on the InstaMsg-Server, as per
+
+[Provisioning Device On InstaMsg-Server](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing)
+
+Please enter the MAC-Address of "eth0" interface in **Provisioning-Id** field, and **test** in **(Re-)Activate Provisioning** field.   
+
+###2)
+Run the following commands ::
+
+**git clone https://github.com/InstaMsg/instamsg-c.git**          
+**cd instamsg-c/setups/raspberry_pi_2/**      
+
+###3)
+For **publisher** binary, run the command
+
+**sh setup.sh publisher**
+
+Alternatively, for **subscriber** binary, run the command
+
+**sh setup.sh subscriber**
+
+
+###4)
+Add the following entries in cron for the root-user (if not already)
+
+*/1   * * * * /home/sensegrow/monitor.sh      
+*/30  * * * * echo > /home/sensegrow/instamsg.log
+
+###5)
+Device will restart at least once. Wait for about 5 minutes for the device to stablize.
+Thereafter, the device must come online on the InstaMsg-Server.    
+
+##6)
+Running logs may be seen at **/home/sensegrow/instamsg.log** on the device-terminal.
