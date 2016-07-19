@@ -14,7 +14,7 @@ Run the following commands ::
 **sh setup.sh publisher**
 
 ###2)
-Add the following entries in cron for the root-user
+Add the following entries in cron for the root-user (if not already)
 
 */1   * * * * /home/sensegrow/monitor.sh      
 */30  * * * * echo > /home/sensegrow/instamsg.log
