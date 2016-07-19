@@ -16,5 +16,5 @@ Run the following commands ::
 ###2)
 Add the following entries in cron for the root-user
 
-** */1   * * * * /home/sensegrow/monitor.sh **
-** */30  * * * * echo > /home/sensegrow/instamsg.log **
+*/1   * * * * /home/sensegrow/monitor.sh
+*/30  * * * * echo > /home/sensegrow/instamsg.log
