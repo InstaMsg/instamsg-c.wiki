@@ -15,12 +15,12 @@ The machines for **publisher** and **subscriber** need not be of the same type. 
 The important thing is that the devices must be created on the InstaMsg-Server in the same **Account** ==> **App** ==> **Tenant**. As long as this holds true, messaging would work in a device-type-agnostic manner.
 
 ##c)
-The details for compiling the binaries for a new platform are [here](https://github.com/InstaMsg/instamsg-c/wiki)             
-
-
-
-
-
+The details for compiling the binaries for a new platform are [here](https://github.com/InstaMsg/instamsg-c/wiki).             
+                     
+                     
+                      
+                          
+                                
 # 32-bit Ubuntu, on 32-bit Intel Processor
 
 ###1)
