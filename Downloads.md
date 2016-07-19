@@ -14,7 +14,7 @@ Provision the device on the InstaMsg-Server, as per
 
 [Provisioning Device On InstaMsg-Server](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing)
 
-Please enter the MAC-Address of "wlan0" interface in **Provisioning-Id** field, and **test** in **(Re-)Activate Provisioning** field.   
+Please enter the MAC-Address of "eth0" interface in **Provisioning-Id** field, and **test** in **(Re-)Activate Provisioning** field.   
 
 ###2)
 Run the following commands ::
