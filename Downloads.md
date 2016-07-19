@@ -1,6 +1,6 @@
 # Purpose
 
-This page contains the steps to quickly deploy the pre-compiled binaries, and get up and running with the InstaMsg-Server.  
+This page contains the steps to quickly deploy the pre-compiled binaries to demonstrate pub-sub feature, and get up and running with the InstaMsg-Server.  
     
 (The details for compiling the binaries for a new platform are at [Home](https://github.com/InstaMsg/instamsg-c/wiki))
 
