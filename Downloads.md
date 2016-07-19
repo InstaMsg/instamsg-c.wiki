@@ -1,6 +1,6 @@
 # Purpose
 
-This page contains the steps to quickly deploy the pre-compiled binaries, and get up and running with the InstaMsg-Server. (The details for compiling the binaries for a new platform are at [Home](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing))
+This page contains the steps to quickly deploy the pre-compiled binaries, and get up and running with the InstaMsg-Server. (The details for compiling the binaries for a new platform are at [Home](https://github.com/InstaMsg/instamsg-c/wiki))
 
 # 32-bit Ubuntu, on 32-bit Intel Processor
 
