@@ -21,7 +21,7 @@ The details for compiling the binaries for a new platform are [here](https://git
                       
                           
                                 
-# 32-bit Ubuntu, on 32-bit Intel Processor
+# 32-bit Ubuntu on 32-bit Intel Processor
 
 ###1)
 Provision the device on the InstaMsg-Server, as per
@@ -62,7 +62,7 @@ Running logs may be seen at **/home/sensegrow/instamsg.log** on the device-termi
 
 
 
-# Raspbian, on Raspberry-Pi 2
+# Raspbian on Raspberry-Pi 2
 
 ###1)
 Provision the device on the InstaMsg-Server, as per
