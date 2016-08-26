@@ -152,7 +152,7 @@ In the following method in **device/test_device/instamsg/device_misc.c**
 
 Let's the UUIDs retured are ::
 
-**TEST-DEVICE:UUID:Key-1** for instance-1
+**TEST-DEVICE:UUID:Key-1** for instance-1       
 **TEST-DEVICE:UUID:Key-2** for instance-2
 
 ##7)
