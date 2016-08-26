@@ -169,7 +169,7 @@ Let's say the keys returned are ::
 
 ##7)
 
-Provision the above two devices, using the corresponding value returned from step-9 as the **provisioning-id**, and the *(Re-)Activate Provisioning* fields. Please refer the following link for provisioning-details ::
+Provision the above two devices, using the corresponding value returned from step-9 as the **provisioning-id**, and the **(Re-)Activate Provisioning** fields. Please refer the following link for provisioning-details ::
 
 [Provisioning Device On InstaMsg-Server](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing)
 
