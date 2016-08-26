@@ -128,76 +128,23 @@ Also, define other values as appropriate to the platform, in **device/test_devic
 ##5)  
 Next, run the following two commands, which compile the "publisher" and "subscriber" binaries for test_device.  
 
-Both these commands must run successfully without any errors. If not, the file **device/test_device/instamsg/Makefile** needs to be re-examined and modified accordingly.  
-
-***Please do not move forward, unless the commands run to perfection. There is no point moving forward if this step is not passed successfully***.
-
 `./build_binary.sh publisher test_device`  
-`./build_binary.sh subscriber test_device`
+`./build_binary.sh subscriber test_device`    
 
-##6)  
-Now, that the binaries are compiled, we must run them.
-But before that, we need a "logger", by which we can track what the binary is doing.
+Both these commands will fail, as several compile-time errors stating "Function not implemented." will occur.
 
-(Unfortunately), this section is in **Device-Specific** section, and the device will have to implement the logging interface.
+The functions are in the following files, which have to be absolutely implemented by the device-implementor ::  
 
-Two options exist ::
-
-####File-System-Based Logger
-
-If device chooses to use this, then the device must do the following three sub-steps ::
-
-a)   
-Implement (at a minimum) the following three methods in **device/test_device/instamsg/device_file_system.c**
-
-* `void connect_underlying_file_system_medium_guaranteed(FileSystem* fs)`  
-* `int file_system_write(FileSystem *fs, unsigned char* buffer, int len)` 
-* `void release_underlying_file_system_medium_guaranteed(FileSystem* fs)` 
-
-Please refer **device/linux_desktop/instamsg/device_file_system.c** and **device/linux_desktop/instamsg/device_file_system.h** for implementation-example of the above 3 methods.
-
-b)  
-Change the following in **device/test_device/instamsg/device_defines.h** from
-
-`#define FILE_SYSTEM_ENABLED         0`  
-to  
-`#define FILE_SYSTEM_ENABLED         1`
-
-c)  
-From now on, remember that **/home/sensegrow/instamsg.log** is the log-file :)
+* device/test_device/instamsg/device_config.c
+* device/test_device/instamsg/device_watchdog.c
+* device/test_device/instamsg/device_file_system.c (provided **#define FILE_SYSTEM_ENABLED** is 1)
+* device/test_device/instamsg/device_socket.c
+* device/test_device/instamsg/device_time.c
+* device/test_device/instamsg/device_misc.c (some methods)
 
 
-####Serial Logger
-
-If device chooses to use this, then the device must implement the following three methods in **device/test_device/instamsg/device_serial_logger.c**
-
-* `void init_serial_logger()`  
-* `int serial_logger_write(unsigned char* buffer, int len)`  
-* `void release_serial_logger()` 
-
-##7)
-Also, the following methods need to be implemented in **device/test_device/instamsg/device_time.c**, else the binaries will crash due to not-available timer-functions.
-
-* `void init_global_timer()`  
-* `unsigned long getMinimumDelayPossibleInMicroSeconds()`  
-* `void minimumDelay()`  
-* `unsigned long getCurrentTick()`
-
-Please refer **device/linux_desktop/instamsg/device_time.c** for example-implementations.
-
-
-##8)
-Also, the following methods need to be implemented in **device/test_device/instamsg/device_config.c**. This is required because the device needs to store certain secret-information, for it to enable to connect to the InstaMsg-Server.
-
-* `void init_config()`  
-* `int get_config_value_from_persistent_storage(const char *key, char *buffer, int maxBufferLength)`  
-* `int save_config_value_on_persistent_storage(const char *key, const char *value)`  
-* `int delete_config_value_from_persistent_storage(const char *key)`
-
-Please refer **device/linux_desktop/instamsg/device_config.c** for example-implementations.
-
-##9)
-Lastly, implement the following method in **device/test_device/instamsg/device_misc.c**
+##6)
+In the following method in **device/test_device/instamsg/device_misc.c**
 
 `void get_device_uuid(char *buffer, int maxbufferlength)`  
 
@@ -208,7 +155,7 @@ Let's say, above method provides the following values for our two instances of t
 * Instance-1 ==> TEST-DEVICE:UUID:Key-1
 * Instance-2 ==> TEST-DEVICE:UUID:Key-2
 
-##10)
+##7)
 
 Provision the above two devices, using the corresponding value returned from step-9 as the **provisioning-id**. Please refer the following link for provisioning-details ::
 
@@ -224,194 +171,20 @@ Let's say, after provisioning, following client-ids are returned ::
 * Instance-1 ==> d0f52040-a890-11e4-bf6e-404014d5dd81
 * Instance-2 ==> 2ebb9430-aa9d-11e4-a4c6-404014d5dd81
 
-##11)
-Re-compile the binaries, as per step 4).
+##8)
+Re-compile the binaries, as per step 5).
 
-
-##12)
-Now with logger- and timer-interfaces implemented, run the "subscriber" binary as ::
-
-`./build/subscriber/test_device/instamsg`  
-
-It gives failure logs as below ::
-
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Socket not available at physical layer .. so nothing can be read from socket.`  
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`
-
-
-##13)
-Kill the "subscriber" binary, and similarly  run the "publisher" binary, as
-
-`./build/publisher/test_device/instamsg`
-
-Following logs are obtained ::
-
-`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`     
-`Socket not available at physical layer .. so nothing can be read from socket.`      
-`Publishing message [Test 1] to topic [listener_topic]`      
-`Socket not available at physical layer .. so packet cannot be sent to server.`     
-`Publishing failed, error-code = [-1]`       
-
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`      
-`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`      
-`Socket not available at physical layer .. so nothing can be read from socket.`     
-`No result obtained for msgId [1] in the specified period`     
-
-`Publishing message [Test 2] to topic [listener_topic]`     
-`Socket not available at physical layer .. so packet cannot be sent to server.`    
-`Publishing failed, error-code = [-1]`    
-
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`   
-`Device-UUID :: [ATOLL:IMEI:353173063467219]`    
-`Socket not available at physical layer .. so nothing can be read from socket.`   
-`No result obtained for msgId [2] in the specified period`   
-
-`Publishing message [Test 3] to topic [listener_topic]`       
-`Socket not available at physical layer .. so packet cannot be sent to server.`    
-`Publishing failed, error-code = [-1]`    
-
-`COMPLETE [TCP-SOCKET] STRUCTURE, INCLUDING THE UNDERLYING MEDIUM CLEANED FOR HOST = [platform.instamsg.io], PORT = [1883].`      
-`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`        
-`Socket not available at physical layer .. so nothing can be read from socket.`    
-`No result obtained for msgId [3] in the specified period`    
-
-
-
-##14)
-As is evident in steps 11) and 12), there is no connectivity, hence none of the binaries are able to connect to InstaMsg-Server. So, we would need to implement the following methods in **device/test_device/instamsg/device_socket.c**
-
-* `void connect_underlying_socket_medium_try_once(Socket* socket)`  
-* `int socket_read(Socket* socket, unsigned char* buffer, int len, unsigned char guaranteed)`  
-* `int socket_write(Socket* socket, unsigned char* buffer, int len)`    
-* `void release_underlying_socket_medium_guaranteed(Socket* socket)`  
-
-Please refer **device/linux_desktop/instamsg/device_socket.h** and **device/linux_desktop/instamsg/device_socket.c** for example-implementations.
-
-#15)
-If the implementation in 14) is secure, change the following in **device/test_device/instamsg/device_defines.h** from
-
-`#define SSL_ENABLED         0`  
-to  
-`#define SSL_ENABLED         1`
-
-##16) (Only applicable for GSM-devices)
-
-For GSM devices, additional following things need to be done ::
-
-Implement the following method in **device/test_device/instamsg/device_socket.c**
-
-`void get_latest_sms_containing_substring(Socket *socket, char *buffer, const char *substring)`
-
-Change the following in **device/test_device/instamsg/device_defines.h** from
-
-`#define GSM_INTERFACE_ENABLED         0`  
-to  
-`#define GSM_INTERFACE_ENABLED         1`
-
-##17)
-Re-compile the binaries, as per step 4).
-
-##18)
+##9)
 On **first** instance of the particular test_device, run the **subscriber** binary as ::
 
 `./build/subscriber/test_device/instamsg`
 
-and the following logs are observed in the log-interface of this first-instance ::
-
-`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [platform.instamsg.io], PORT = [1883].`  
-`Device-UUID :: [TEST-DEVICE:UUID:Key-1]`  
-`Connected successfully to InstaMsg-Server.`   
-`Not publishing empty-message to topic [instamsg/client/session]`   
-`Not publishing empty-message to topic [instamsg/client/metadata]`   
-`Not publishing empty-message to topic [instamsg/client/signalinfo]`    
-`Subscribing to topic [listener_topic]`    
-`Subscribed successfully.`  
-
-`Received client-id from server via PROVACK [d0f52040-a890-11e4-bf6e-404014d5dd81]`  
-
-
-`The special-topics value :: `  
-
-
-`FILES_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/files],`  
-`REBOOT_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/reboot],`  
-`ENABLE_SERVER_LOGGING_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/enableServerLogging],`  
-`SERVER_LOGS_TOPIC = [instamsg/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/logs],`  
-`FILE_UPLOAD_URL = [/api/beta/clients/d0f52040-a890-11e4-bf6e-404014d5dd81/files]`
-
-`SUBACK received for msg-id [1]`  
-
-**As is seen, the "subscriber" binary has successfully subscribed to "listener_topic" (confirmed by receipt of SUBACK), and will receive messages whenever someone publishes messages on this "listener_topic".**
-
-
-##19)
+##10)
 On **second** instance of the particular test_device, run the **publisher** binary as ::
 
 `./build/publisher/test_device/instamsg`
 
-and the following logs are observed in the log-interface of this second-instance ::
-  
-`TCP-SOCKET UNDERLYING_MEDIUM INITIATED FOR HOST = [platform.instamsg.io], PORT = [1883].`   
-`Device-UUID :: [TEST-DEVICE:UUID:Key-2]`   
-`Connected successfully to InstaMsg-Server.`   
-`Not publishing empty-message to topic [instamsg/client/session]`   
-`Not publishing empty-message to topic [instamsg/client/metadata]`   
-`Not publishing empty-message to topic [instamsg/client/signalinfo]`   
-`Received client-id from server via PROVACK [2ebb9430-aa9d-11e4-a4c6-404014d5dd81]`  
-
-
-`The special-topics value :: `  
-
-
-`FILES_TOPIC = [instamsg/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/files],`  
-`REBOOT_TOPIC = [instamsg/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/reboot],`  
-`ENABLE_SERVER_LOGGING_TOPIC = [instamsg/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/enableServerLogging],`  
-`SERVER_LOGS_TOPIC = [instamsg/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/logs],`  
-`FILE_UPLOAD_URL = [/api/beta/clients/2ebb9430-aa9d-11e4-a4c6-404014d5dd81/files]`  
-
-`Publishing message [Test 1] to topic [listener_topic]`  
-`Published successfully.`  
-
-`PUBACK received for msg-id [4]`  
-`PUBCOMP received for msg-id [4]`  
-`Publishing message [Test 2] to topic [listener_topic]`  
-`Published successfully.`  
-
-`PUBACK received for msg-id [5]`  
-`PUBCOMP received for msg-id [5]`  
-`Publishing message [Test 3] to topic [listener_topic]`  
-`Published successfully.`  
-
-`PUBACK received for msg-id [6]`  
-`PUBCOMP received for msg-id [6]`  
-`Publishing message [Test 4] to topic [listener_topic]`  
-`Published successfully.`  
-
-`PUBACK received for msg-id [7]`  
-`PUBCOMP received for msg-id [7]`  
-`Publishing message [Test 5] to topic [listener_topic]`  
-`Published successfully.`  
-
-`PUBACK received for msg-id [8]`  
-`PUBCOMP received for msg-id [8]` 
-
-##20)
+##11)
 Finally, back to **first** instance running the **subscriber**, we observe that the messages published from **publisher** are received on **subscriber** ::
 
 `Test 1`  
@@ -431,29 +204,6 @@ Note that following intermediate-logs like
 
  will be observed periodically, as this is a heartbeat-mechanism between the device-client and instamsg-server (via exchange of MQTT-PINGREQ and MQTT-PINGRESP messages).
 
-
-#Conclusion
-
-We have successfully deployed binaries (**subscriber** on Instance-1 of test_device, and **publisher** on Instance-2 of test_device), by simply implementing the following interfaces
-
-* Logging-Interface
-* Timing-Interface
-* UUID-generator-Interface
-* Networking-Interface
-
-#Optional-Kernel-APIs
-
-### Config-APIs
-
-These APIs are required, if we wish to control certain configurations from the InstaMsg-Server.    
-Following methods need to be implemented in **device/test_device/instamsg/device_config.c**, for the configurations to be "editable from server"
-
-`void init_config()`    
-`int get_config_value_from_persistent_storage(const char *key, char *buffer, int maxBufferLength)`      
-`int save_config_value_on_persistent_storage(const char *key, const char *value)`     
-`int delete_config_value_from_persistent_storage(const char *key)`    
-
-Please refer **device/linux_desktop/instamsg/device_config.c** for example-implementations.
 
 #User-APIs
 
