@@ -150,11 +150,6 @@ In the following method in **device/test_device/instamsg/device_misc.c**
 
 **The above method must fill in a truly-universally-unique-value for each device in "buffer".**
 
-Let's say, above method provides the following values for our two instances of test_device ::
-
-* Instance-1 ==> TEST-DEVICE:UUID:Key-1
-* Instance-2 ==> TEST-DEVICE:UUID:Key-2
-
 ##7)
 
 Provision the above two devices, using the corresponding value returned from step-9 as the **provisioning-id**. Please refer the following link for provisioning-details ::
