@@ -150,14 +150,26 @@ In the following method in **device/test_device/instamsg/device_misc.c**
 
 **The above method must fill in a truly-universally-unique-value for each device in "buffer".**
 
-Let's the UUIDs retured are ::
+Let's say the UUIDs returned are ::
 
 **TEST-DEVICE:UUID:Key-1** for instance-1       
 **TEST-DEVICE:UUID:Key-2** for instance-2
 
+Also,
+
+`void get_prov_pin_for_non_gsm_devices(char *buffer, int maxbufferlength)`  
+
+**The above method must fill in a first-time provisioning-key into "buffer".**
+
+Let's say the keys returned are ::
+
+**key-1** for instance-1       
+**key-2** for instance-2
+
+
 ##7)
 
-Provision the above two devices, using the corresponding value returned from step-9 as the **provisioning-id**. Please refer the following link for provisioning-details ::
+Provision the above two devices, using the corresponding value returned from step-9 as the **provisioning-id**, and the *(Re-)Activate Provisioning* fields. Please refer the following link for provisioning-details ::
 
 [Provisioning Device On InstaMsg-Server](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing)
 
