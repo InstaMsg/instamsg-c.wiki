@@ -137,10 +137,10 @@ The functions are in the following files, which have to be absolutely implemente
 
 * device/test_device/instamsg/device_config.c
 * device/test_device/instamsg/device_watchdog.c
-* device/test_device/instamsg/device_file_system.c (provided **#define FILE_SYSTEM_ENABLED** is 1)
+* device/test_device/instamsg/device_file_system.c (**conditional-compilation**)
 * device/test_device/instamsg/device_socket.c
 * device/test_device/instamsg/device_time.c
-* device/test_device/instamsg/device_misc.c (some methods)
+* device/test_device/instamsg/device_misc.c 
 
 
 ##6)
