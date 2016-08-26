@@ -219,7 +219,6 @@ Note that following intermediate-logs like
 * [Log-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/log.h#L33)   
 
 * [Config-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/config.h#L29)  
-Please note for this to work, the [kernel-config-APIs](https://github.com/InstaMsg/instamsg-c/wiki#config-apis) must be implemented first (just one-time-process, as with every other InstaMsg-Kernel-API).
 
 #Writing new-application
 
