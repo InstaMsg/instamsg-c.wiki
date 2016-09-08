@@ -224,7 +224,7 @@ Note that following intermediate-logs like
 
 With the InstaMsg-Kernel APIs implemented as part of the above publisher/subscriber binary, new application can be simply written by calling the following method ::
 
-[Application-Starter-Method](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L525)  
+[Application-Starter-Method](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L523)  
 
 
 Kindly view following sample applications bundled with InstaMsg.
