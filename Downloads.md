@@ -12,6 +12,10 @@ This application allows a client/device to listen to messages, being published b
 
 This application is an IoEye-based application, which fires Modbus-commands on serial port, listens for the response, and then sends the data in ioeye-wrapped-packet to InstaMsg-Server.
 
+## Streaming
+
+This application does not add any "additional application" logic, and is used primarily to use the media-streaming functionality of InstaMsg-framework.
+
           
                  
              
