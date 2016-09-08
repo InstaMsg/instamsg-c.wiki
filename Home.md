@@ -214,11 +214,11 @@ Note that following intermediate-logs like
 
 #User-APIs
 
-* [Messaging-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L134)  
+* [Messaging-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/instamsg.h#L164)  
 
-* [Log-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/log.h#L33)   
+* [Log-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/log.h#L66)   
 
-* [Config-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/config.h#L29)  
+* [Config-APIs](https://github.com/InstaMsg/instamsg-c/blob/master/common/instamsg/driver/include/config.h#L62)  
 
 #Writing new-application
 
