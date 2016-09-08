@@ -12,7 +12,10 @@ This application allows a client/device to listen to messages, being published b
 
 This application is an IoEye-based application, which fires Modbus-commands on serial port, listens for the response, and then sends the data in ioeye-wrapped-packet to InstaMsg-Server.
 
-
+          
+                 
+             
+               
 # Supported Devices (so far)
 
 | Platform | Network | Logging | GPS Availability | Media-Streaming Availability | 
@@ -24,7 +27,10 @@ This application is an IoEye-based application, which fires Modbus-commands on s
 | Lanner-PC | Ethernet, GPRS (2G/3G) | File-System | No | No |
 | Maestro-E220 | Ethernet, Wifi, GPRS (2G/3G) | File-System | No | No |
 
-
+           
+               
+            
+                    
 # Deploying application-binaries on supported-devices
 
 Kindly follow the document at link:    
