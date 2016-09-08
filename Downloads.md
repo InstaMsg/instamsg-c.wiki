@@ -27,5 +27,6 @@ This application is an IoEye-based application, which fires Modbus-commands on s
 
 # Deploying application-binaries on supported-devices
 
-Kindly follow the document at link:  
+Kindly follow the document at link:    
+
 https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit?usp=sharing
