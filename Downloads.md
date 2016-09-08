@@ -100,7 +100,11 @@ Thereafter, the device must come online on the InstaMsg-Server.
 ##6)
 Running logs may be seen at **/home/sensegrow/instamsg.log** on the device-terminal.
 
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Platform | Details | Network | Logging | GPS Availability | Media-Streaming Availability | 
+| --- | --- | --- | --- | --- | --- |
+| Linux-Desktop |  | Ethernet, Wifi | File-System | No | Yes |
+| Maestro-M100-3G |  | GPRS (3G) | File-System | Yes | No |
+| Raspberry-Pi |  | Ethernet, Wifi | File-System | No | Yes |
+| AR501 |  | GPRS (2G/3G) | Serial | No | No |
+| Lanner-PC |  | Ethernet, GPRS (2G/3G) | File-System | No | No |
+| Maestro-E220 |  | Ethernet, Wifi, GPRS (2G/3G) | File-System | No | Yes |
