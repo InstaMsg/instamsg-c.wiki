@@ -22,7 +22,7 @@ This application does not add any "additional application" logic, and is used pr
                
 # Supported Devices (so far)
 
-| Platform | Network-Interface medium(s) | Diagnostic-Logging medium | GPS | Media-Streaming | 
+| Platform | Network-Medium(s) | Diagnostic-Logging-Medium | GPS | Media-Streaming | 
 | --- | --- | --- | --- | --- |
 | Linux-Desktop | Ethernet, Wifi | File-System | No | Yes |
 | Maestro-M100-3G | GPRS (3G) | Serial | Yes | No |
