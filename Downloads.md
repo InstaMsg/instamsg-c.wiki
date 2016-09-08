@@ -8,3 +8,18 @@
 | AR501 | GPRS (2G/3G) | Serial | No | No |
 | Lanner-PC | Ethernet, GPRS (2G/3G) | File-System | No | No |
 | Maestro-E220 | Ethernet, Wifi, GPRS (2G/3G) | File-System | No | No |
+
+
+# Applications (so far)
+
+## Publisher
+
+This application allows a client/device to publish messages, to all the clients/devices present in the same tenant-roof.
+
+## Subsriber
+
+This application allows a client/device to listen to messages, being published by client(s)/device(s) running "publisher" application in the same tenant-roof.
+
+## Energy-Meter
+
+This application is an IoEye-based application, which fires Modbus-commands on serial port, listens for the response, and then sends the data in ioeye-wrapped-packet to InstaMsg-Server.
