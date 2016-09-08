@@ -99,3 +99,8 @@ Thereafter, the device must come online on the InstaMsg-Server.
 
 ##6)
 Running logs may be seen at **/home/sensegrow/instamsg.log** on the device-terminal.
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
