@@ -140,8 +140,10 @@ Both should succeed; however functions in following files need to be implemented
 
 * device/test_device/instamsg/device_time.c         
 
-* device/test_device/instamsg/device_file_system.c (**conditional-compilation**)
-* device/test_device/instamsg/device_serial_logger.c (**for debug-logging on non-file-system-based systems**)
+* device/test_device/instamsg/device_file_system.c   
+  (**for debug-logging on file-system-based systems**)
+* device/test_device/instamsg/device_serial_logger.c    
+  (**for debug-logging on non-file-system-based systems**)
 
 Thereafter, following modules must be implemented ::
 
