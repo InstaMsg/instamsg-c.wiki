@@ -1,5 +1,10 @@
 
 ***
+# Beginnings
+
+Please visit **https://groups.google.com/forum/?hl=en#!forum/instamsg-c-discussions** for a public-platform for discussions on instamsg-c.
+
+
 # Purpose
 
 This page lists down the steps to port an existing InstaMsg-application on a new device.   
