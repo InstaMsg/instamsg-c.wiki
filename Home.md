@@ -131,9 +131,7 @@ Next, run the following two commands, which compile the "publisher" and "subscri
 `./build_binary.sh publisher test_device`  
 `./build_binary.sh subscriber test_device`    
 
-Both these commands will fail, as several compile-time errors stating "Function not implemented." will occur.
-
-The functions are in the following files, which have to be absolutely implemented by the device-implementor ::  
+Both should succeed; however functions in following files need to be implemented ::
 
 * device/test_device/instamsg/device_config.c
 * device/test_device/instamsg/device_watchdog.c
