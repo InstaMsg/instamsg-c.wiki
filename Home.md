@@ -138,14 +138,14 @@ Next, run the following two commands, which compile the "publisher" and "subscri
 
 Both should succeed; however functions in following files need to be implemented. In particular, methods in the following files **must** be implemented first of all ::
 
-* device/test_device/instamsg/device_time.c
+* device/test_device/instamsg/device_time.c         
 
 * device/test_device/instamsg/device_file_system.c (**conditional-compilation**)
 * device/test_device/instamsg/device_serial_logger.c (**for debug-logging on non-file-system-based systems**)
 
 Thereafter, following modules must be implemented ::
 
-* device/test_device/instamsg/device_at.c (**for systems with AT_INTERFACE_ENABLED == 1**
+* device/test_device/instamsg/device_at.c (**for systems with AT_INTERFACE_ENABLED = 1)**
 * device/test_device/instamsg/device_misc.c 
 * device/test_device/instamsg/device_socket.c
 * device/test_device/instamsg/device_config.c
