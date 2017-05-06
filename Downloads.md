@@ -31,7 +31,8 @@ This application does not add any "additional application" logic, and is used pr
 | Lanner-PC | OS | GPRS (2G/3G), Ethernet  | - | File-System | No |
 | Maestro-E220 | OS | GPRS (2G/3G), Ethernet, Wifi | - | File-System | No |
 | Windows | OS | Ethernet, Wifi | - | File-System | No |
-| Proprietary SOCs | Native | GPRS (2G/3G) | Simcom (SIM800, SIM800C) | Serial | Yes |
+| Proprietary SOC-1 | Native | GPRS (2G/3G) | Simcom (SIM800) | Serial | Yes |
+| Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom (SIM800C) | Serial | Yes |
 
            
                
