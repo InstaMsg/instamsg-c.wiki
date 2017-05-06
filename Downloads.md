@@ -25,11 +25,13 @@ This application does not add any "additional application" logic, and is used pr
 | Platform | Network-Medium(s) | Diagnostic-Logging-Medium | GPS | Media-Streaming | 
 | --- | --- | --- | --- | --- |
 | Linux-Desktop | Ethernet, Wifi | File-System | No | Yes |
-| Maestro-M100-3G | GPRS (3G) | Serial | Yes | No |
+| Maestro-M100-3G | GPRS (2G/3G) | Serial | Yes | No |
 | Raspberry-Pi | Ethernet, Wifi | File-System | No | Yes |
-| AR501 | GPRS (2G/3G) | Serial | No | No |
+| AR501 | GPRS (2G/3G) on Telit-Modem | Serial | No | No |
 | Lanner-PC | Ethernet, GPRS (2G/3G) | File-System | No | No |
 | Maestro-E220 | Ethernet, Wifi, GPRS (2G/3G) | File-System | No | No |
+| Windows | Ethernet, Wifi | File-System | No | No |
+| Proprietary SOCs | GPRS (2G/3G) on Simcom-Modem | Serial | No | No |
 
            
                
