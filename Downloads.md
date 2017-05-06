@@ -27,11 +27,11 @@ This application does not add any "additional application" logic, and is used pr
 | Linux-Desktop | OS | Ethernet, Wifi | - | File-System | No |
 | Maestro-M100-3G | OS | GPRS (2G/3G)  | - | Serial | Yes |
 | Raspberry-Pi | OS | Ethernet, Wifi | - | File-System | No |
-| AR501 | Native | GPRS (2G/3G) | Telit | Serial | Yes |
+| AR501 | Native | GPRS (2G/3G) | Telit (GL868-Dual) | Serial | Yes |
 | Lanner-PC | OS | GPRS (2G/3G), Ethernet  | - | File-System | No |
 | Maestro-E220 | OS | GPRS (2G/3G), Ethernet, Wifi | - | File-System | No |
 | Windows | OS | Ethernet, Wifi | - | File-System | No |
-| Proprietary SOCs | Native | GPRS (2G/3G) | Simcom | Serial | Yes |
+| Proprietary SOCs | Native | GPRS (2G/3G) | Simcom (SIM800, SIM800C) | Serial | Yes |
 
            
                
