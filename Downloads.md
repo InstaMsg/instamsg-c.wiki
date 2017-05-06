@@ -23,7 +23,7 @@ This application does not add any "additional application" logic, and is used pr
 # Supported Devices (so far)
 
 | Platform | Development Over OS/Native | Network-Medium(s) | Diagnostic-Logging-Medium | GPS | Media-Streaming | 
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | Linux-Desktop | OS | Ethernet, Wifi | File-System | No | Yes |
 | Maestro-M100-3G | OS | GPRS (2G/3G)  | Serial | Yes | No |
 | Raspberry-Pi | OS | Ethernet, Wifi | File-System | No | Yes |
