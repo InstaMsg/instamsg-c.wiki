@@ -22,16 +22,16 @@ This application does not add any "additional application" logic, and is used pr
                
 # Supported Devices (so far)
 
-| Platform | Development Over OS/Native | Network-Medium(s) | Diagnostic-Logging-Medium | GPS | Media-Streaming | 
-| --- | --- | --- | --- | --- | --- |
-| Linux-Desktop | OS | Ethernet, Wifi | File-System | No | Yes |
-| Maestro-M100-3G | OS | GPRS (2G/3G)  | Serial | Yes | No |
-| Raspberry-Pi | OS | Ethernet, Wifi | File-System | No | Yes |
-| AR501 | Native | GPRS (2G/3G) on Telit-Modem via native AT-commands | Serial | No | No |
-| Lanner-PC | OS | Ethernet, GPRS (2G/3G) | File-System | No | No |
-| Maestro-E220 | OS | Ethernet, Wifi, GPRS (2G/3G) | File-System | No | No |
-| Windows | OS | Ethernet, Wifi | File-System | No | No |
-| Proprietary SOCs | Native | GPRS (2G/3G) on Simcom-Modem via native AT-commands | Serial | No | No |
+| Platform | Development Over OS/Native | Network-Medium(s) | Modem (for "native" cases) | Diagnostic-Logging-Medium | GPS | Media-Streaming | 
+| --- | --- | --- | --- | --- | --- | --- |
+| Linux-Desktop | OS | Ethernet, Wifi | - | File-System | No | Yes |
+| Maestro-M100-3G | OS | GPRS (2G/3G)  | - | Serial | Yes | No |
+| Raspberry-Pi | OS | Ethernet, Wifi | - | File-System | No | Yes |
+| AR501 | Native | GPRS (2G/3G) | Telit | Serial | No | No |
+| Lanner-PC | OS | Ethernet, GPRS (2G/3G) | - | File-System | No | No |
+| Maestro-E220 | OS | Ethernet, Wifi, GPRS (2G/3G) | - | File-System | No | No |
+| Windows | OS | Ethernet, Wifi | - | File-System | No | No |
+| Proprietary SOCs | Native | GPRS (2G/3G) | Simcom | Serial | No | No |
 
            
                
