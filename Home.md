@@ -2,7 +2,7 @@
 ***
 # Beginnings
 
-Please visit **http://support.sensegrow.com/support/home** for a public-platform for discussions on instamsg-c.
+Please visit **http://support.sensegrow.com/discussions** for a public-platform for discussions on instamsg-c.
 
 
 # Purpose
