@@ -22,7 +22,7 @@ This application does not add any "additional application" logic, and is used pr
                
 # Supported Devices (so far)
 
-| Platform | Development Over OS/Native | Network-Medium(s) | Modem (for "native" cases) | Diagnostic-Logging-Medium | GPS |
+| Platform | Development Over OS/Native | Network-Medium(s) | Modem (for GPRS "native" cases) | Diagnostic-Logging-Medium | GPS |
 | --- | --- | --- | --- | --- | --- |
 | Linux-Desktop | OS | Ethernet, Wifi | - | File-System | No |
 | Maestro-M100-3G | OS | GPRS (2G/3G)  | - | Serial | Yes |
@@ -33,6 +33,7 @@ This application does not add any "additional application" logic, and is used pr
 | Windows | OS | Ethernet, Wifi | - | File-System | No |
 | Proprietary SOC-1 | Native | GPRS (2G/3G) | Simcom (SIM800) | Serial | Yes |
 | Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom (SIM800C) | Serial | Yes |
+| Proprietary SOC-3 | Native | Ethernet | - | Serial | No |
 
            
                
