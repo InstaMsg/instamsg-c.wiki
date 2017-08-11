@@ -1,13 +1,13 @@
 # Assumptions
 
-It is assumed that the reader is familiar with the working of maestro-e225 in general, and the main purpose of landing here is to identifiy how to install the ioeye-binary.
+It is assumed that the reader is familiar with the working of maestro-e220 in general, and the main purpose of landing here is to identifiy how to install the ioeye-binary.
 
-If starting from absolute scratch on maestro-e225, please consult [this](https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit#heading=h.2jxsxqh).
+If starting from absolute scratch on maestro-e220, please consult [this](https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit#heading=h.2jxsxqh).
 
 # Terminologies
 
 * _base-machine_ is the machine through which the device is connected via ethernet-wire. A typical example is when the maestro-e225 device is connected to a windows-laptop via ethernet-wire.
-* _device_ is the maestro-e225 unit.
+* _device_ is the maestro-e220 unit.
 
 # Steps
 
