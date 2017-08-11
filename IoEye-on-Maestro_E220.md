@@ -19,7 +19,7 @@ If starting from absolute scratch on maestro-e220, please consult [this](https:/
   * **cd instamsg-c/setups/maestro-e220**
   * **ls -lrth energy-meter_maestro-e220_***
 
-* The last command would the latest binary to be installed. At the time of writing this, the file name is **energy-meter_maestro-e220_11.9.0_11.9.0**
+* The last command would display the latest binary to be installed. At the time of writing this, the file name is **energy-meter_maestro-e220_11.9.0_11.9.0**
 
 * Finally, run the following command (on the _base-machine_)
 
