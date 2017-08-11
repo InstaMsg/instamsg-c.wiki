@@ -6,8 +6,9 @@ If starting from absolute scratch on maestro-e220, please consult [this](https:/
 
 # Terminologies
 
-* _base-machine_ is the machine through which the device is connected via ethernet-wire. A typical example is when the maestro-e225 device is connected to a windows-laptop via ethernet-wire.
 * _device_ is the maestro-e220 unit.
+* _base-machine_ is the machine through which the _device_ is connected via ethernet-wire. A typical example is when the maestro-e225 device is connected to a windows-laptop via ethernet-wire.
+
 
 # Steps to install IoEye-binary
 
