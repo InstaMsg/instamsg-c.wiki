@@ -9,4 +9,4 @@ If starting from absolute scratch on maestro-m100-3g, please consult [this](http
 
 * Visit this [page](https://github.com/InstaMsg/instamsg-c/tree/master/setups/maestro-m100-3g)
 
-* If the SIM is to be used in 2G-mode, install the binary with **-2g** in its name, else if the SIM is to be used in 3G-mode, install the binary with the **-3g** in its name.
+* If the SIM is to be used in 2G-mode, install the binary with **-2g** in its name, else if the SIM is to be used in 3G-mode, install the binary with **-3g** in its name.
