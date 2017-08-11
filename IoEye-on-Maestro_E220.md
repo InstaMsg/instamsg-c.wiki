@@ -9,7 +9,7 @@ If starting from absolute scratch on maestro-e220, please consult [this](https:/
 * _base-machine_ is the machine through which the device is connected via ethernet-wire. A typical example is when the maestro-e225 device is connected to a windows-laptop via ethernet-wire.
 * _device_ is the maestro-e220 unit.
 
-# Steps
+# Steps to install IoEye-binary
 
 * Ensure that the _device_ has [this](https://github.com/InstaMsg/instamsg-c/blob/master/setups/maestro-e220/maestro-e220-v220RC10-G-13042017.bin) image installed.     
 
