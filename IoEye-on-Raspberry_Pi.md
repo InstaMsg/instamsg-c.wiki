@@ -10,13 +10,13 @@ If starting from absolute scratch on raspberry-pi, please consult [this](https:/
 
 # Steps to install IoEye-binary
 
-* Ensure that the _device_ has [this](https://github.com/InstaMsg/instamsg-c/blob/master/setups/maestro-e220/maestro-e220-v220RC10-G-13042017.bin) image installed.     
+* Setup the usb-port, as detailed [here](https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit#heading=h.tyjcwt)
 
 * On the _device_, run the following commands
                       
   * **git clone https://github.com/InstaMsg/instamsg-c.git**         
   * **cd instamsg-c/setups/pi**
-  * **ls -lrth energy-meter_maestro-e220_***
+  * **ls -lrth energy-meter_pi_***
 
 * The last command would display the latest binary to be installed. At the time of writing this, the file name is **energy-meter_pi_6.4.0_6.4.0**
 
