@@ -10,7 +10,7 @@ If starting from absolute scratch on raspberry-pi, please consult [this](https:/
 
 # Steps to install IoEye-binary
 
-* Setup the usb-port, as detailed [here](https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit#heading=h.tyjcwt)
+* Setup the usb-port on the _device_, as detailed [here](https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit#heading=h.tyjcwt)
 
 * On the _device_, run the following commands
                       
