@@ -4,7 +4,7 @@
 
 # Steps
 
-* Ensure that the device has [this](https://github.com/InstaMsg/instamsg-c/blob/master/setups/maestro-e220/maestro-e220-v220RC10-G-13042017.bin) image installed.
+* Ensure that the device has [this](https://github.com/InstaMsg/instamsg-c/blob/master/setups/maestro-e220/maestro-e220-v220RC10-G-13042017.bin) image installed.  
 * On the base-machine, run the following commands       
 **git clone https://github.com/InstaMsg/instamsg-c.git**      
 **cd instamsg-c/setups/maestro-e220**
