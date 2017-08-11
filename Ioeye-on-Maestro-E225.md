@@ -1,1 +1,1 @@
-dc
+* Ensure that the device has this image installed. 
