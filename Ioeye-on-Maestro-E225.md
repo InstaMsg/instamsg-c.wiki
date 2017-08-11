@@ -8,5 +8,5 @@
 
 * On the base-machine, run the following commands
                       
-**git clone https://github.com/InstaMsg/instamsg-c.git**         
-**cd instamsg-c/setups/maestro-e220**
+  * **git clone https://github.com/InstaMsg/instamsg-c.git**         
+  * **cd instamsg-c/setups/maestro-e220**
