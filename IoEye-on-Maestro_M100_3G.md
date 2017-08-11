@@ -5,7 +5,7 @@ It is assumed that the reader is familiar with the working of maestro-m100-3g in
 If starting from absolute scratch on maestro-m100-3g, please consult [this](https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit#heading=h.qsh70q).
 
 
-# Steps
+# Steps to install IoEye-binary
 
 * Visit this [page](https://github.com/InstaMsg/instamsg-c/tree/master/setups/maestro-m100-3g)
 
