@@ -2,7 +2,7 @@
 
 It is assumed that the reader is familiar with the working of maestro-e225 in general, and the main purpose of landing here is to identifiy how to install the ioeye-binary.
 
-If starting from absolute scratch on maestro-e225, please consult [this](https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit#)
+If starting from absolute scratch on maestro-e225, please consult [this](https://docs.google.com/document/d/1hDlUClluaITZNJVYW8COJjAQUIkIVxxEh28ng4ZEQec/edit#).
 
 # Terminologies
 
