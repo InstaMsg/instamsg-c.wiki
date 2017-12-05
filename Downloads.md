@@ -22,19 +22,19 @@ This application does not add any "additional application" logic, and is used pr
                
 # Supported Devices (so far)
 
-| Platform | Development-Environment | Network-Medium(s) | Modem (for GPRS "native" cases) | Diagnostic-Logging-Medium | GPS |
-| --- | --- | --- | --- | --- | --- |
-| Linux-Desktop | Ubuntu | Ethernet, Wifi | - | File-System | No |
-| Maestro-M100-3G | OpenAT (on Windows)| GPRS (2G/3G)  | - | Serial | Yes |
-| Raspberry-Pi | Raspbian | Ethernet, Wifi | - | File-System | No |
-| AR501 | Tivaware Toolchain (on Ubuntu) | GPRS (2G/3G) | Telit-GL868-Dual | Serial | Yes |
-| Lanner-PC | Ubuntu | GPRS (2G/3G), Ethernet  | - | File-System | No |
-| Maestro-E220 | OpenWRT (on Ubuntu) | GPRS (2G/3G), Ethernet, Wifi | - | File-System | No |
-| Windows | Windows | Ethernet, Wifi | - | File-System | No |
-| Proprietary SOC-1 | Keil (on Windows) | GPRS (2G/3G) | Simcom-800 | Serial | Yes |
-| Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom-800C | Serial | Yes |
+| Platform | Development-Environment | Network-Medium(s) | Modem (for GPRS "native" cases) | 
+| --- | --- | --- | --- |
+| Linux-Desktop | Ubuntu | Ethernet, Wifi | - |
+| Maestro-M100-3G | OpenAT (on Windows)| GPRS (2G/3G)  | - |
+| Raspberry-Pi | Raspbian | Ethernet, Wifi | - | 
+| AR501 | Tivaware Toolchain (on Ubuntu) | GPRS (2G/3G) | Telit-GL868-Dual | 
+| Lanner-PC | Ubuntu | GPRS (2G/3G), Ethernet  | - | 
+| Maestro-E220 | OpenWRT (on Ubuntu) | GPRS (2G/3G), Ethernet, Wifi | - | 
+| Windows | Windows | Ethernet, Wifi | - | 
+| Proprietary SOC-1 | Keil (on Windows) | GPRS (2G/3G) | Simcom-800 | 
+| Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom-800C | 
 | Proprietary SOC-3 | Native | Ethernet | - | Serial | No |
-| Proprietary SOC-3 | Atmel Studio (on Windows) | Ethernet, GPRS (2G/3G) | Simcom-5360 | Serial | Yes |
+| Proprietary SOC-3 | Atmel Studio (on Windows) | Ethernet, GPRS (2G/3G) | Simcom-5360 |
 
            
                
