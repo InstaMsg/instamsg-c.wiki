@@ -27,7 +27,7 @@ This application does not add any "additional application" logic, and is used pr
 | Linux-Desktop | Ubuntu | Ethernet, Wifi | - | File-System | No |
 | Maestro-M100-3G | OpenAT (on Windows)| GPRS (2G/3G)  | - | Serial | Yes |
 | Raspberry-Pi | Raspbian | Ethernet, Wifi | - | File-System | No |
-| AR501 | Native | GPRS (2G/3G) | Telit-GL868-Dual | Serial | Yes |
+| AR501 | Tivaware Toolchain (on Ubuntu) | GPRS (2G/3G) | Telit-GL868-Dual | Serial | Yes |
 | Lanner-PC | Ubuntu | GPRS (2G/3G), Ethernet  | - | File-System | No |
 | Maestro-E220 | OpenWRT (on Ubuntu) | GPRS (2G/3G), Ethernet, Wifi | - | File-System | No |
 | Windows | Windows | Ethernet, Wifi | - | File-System | No |
