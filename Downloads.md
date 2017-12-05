@@ -31,7 +31,7 @@ This application does not add any "additional application" logic, and is used pr
 | Lanner-PC | Ubuntu | GPRS (2G/3G), Ethernet  | - | File-System | No |
 | Maestro-E220 | OpenWRT (on Ubuntu) | GPRS (2G/3G), Ethernet, Wifi | - | File-System | No |
 | Windows | Windows | Ethernet, Wifi | - | File-System | No |
-| Proprietary SOC-1 |  | GPRS (2G/3G) | Simcom-800 | Serial | Yes |
+| Proprietary SOC-1 | Keil (on Windows) | GPRS (2G/3G) | Simcom-800 | Serial | Yes |
 | Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom-800C | Serial | Yes |
 | Proprietary SOC-3 | Native | Ethernet | - | Serial | No |
 | Proprietary SOC-3 | Atmel Studio (on Windows) | Ethernet, GPRS (2G/3G) | Simcom-5360 | Serial | Yes |
