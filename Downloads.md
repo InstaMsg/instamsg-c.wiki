@@ -22,7 +22,7 @@ This application does not add any "additional application" logic, and is used pr
                
 # Supported Devices (so far)
 
-| Target-Platform | Development-Environment | Network-Medium(s) | Modem (for GPRS "native" cases) | 
+| Target-Platform | Development-Environment | Connectivity-Interface(s) on Target-Platform | Modem (for GPRS "native" cases) on Target-Platform | 
 | --- | --- | --- | --- |
 | Linux-Desktop | Ubuntu | Ethernet, Wifi | - |
 | Maestro-M100-3G | OpenAT (on Windows)| GPRS (2G/3G)  | - |
