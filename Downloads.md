@@ -22,18 +22,19 @@ This application does not add any "additional application" logic, and is used pr
                
 # Supported Devices (so far)
 
-| Platform | Development Over OS/Native | Network-Medium(s) | Modem (for GPRS "native" cases) | Diagnostic-Logging-Medium | GPS |
+| Platform | Development-Environment | Network-Medium(s) | Modem (for GPRS "native" cases) | Diagnostic-Logging-Medium | GPS |
 | --- | --- | --- | --- | --- | --- |
-| Linux-Desktop | OS | Ethernet, Wifi | - | File-System | No |
-| Maestro-M100-3G | OS | GPRS (2G/3G)  | - | Serial | Yes |
-| Raspberry-Pi | OS | Ethernet, Wifi | - | File-System | No |
+| Linux-Desktop | Ubuntu | Ethernet, Wifi | - | File-System | No |
+| Maestro-M100-3G | OpenAT (on Windows-Host)| GPRS (2G/3G)  | - | Serial | Yes |
+| Raspberry-Pi | Raspbian | Ethernet, Wifi | - | File-System | No |
 | AR501 | Native | GPRS (2G/3G) | Telit (GL868-Dual) | Serial | Yes |
-| Lanner-PC | OS | GPRS (2G/3G), Ethernet  | - | File-System | No |
-| Maestro-E220 | OS | GPRS (2G/3G), Ethernet, Wifi | - | File-System | No |
-| Windows | OS | Ethernet, Wifi | - | File-System | No |
-| Proprietary SOC-1 | Native | GPRS (2G/3G) | Simcom (SIM800) | Serial | Yes |
-| Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom (SIM800C) | Serial | Yes |
+| Lanner-PC | Ubuntu | GPRS (2G/3G), Ethernet  | - | File-System | No |
+| Maestro-E220 | OpenWRT (on Ubuntu-Host) | GPRS (2G/3G), Ethernet, Wifi | - | File-System | No |
+| Windows | Windows | Ethernet, Wifi | - | File-System | No |
+| Proprietary SOC-1 |  | GPRS (2G/3G) | Simcom-800 | Serial | Yes |
+| Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom-800C | Serial | Yes |
 | Proprietary SOC-3 | Native | Ethernet | - | Serial | No |
+| Proprietary SOC-3 | Atmel-Studio (on Windows-Host) | Ethernet, GPRS (2G/3G) | Simcom-5360 | Serial | Yes |
 
            
                
