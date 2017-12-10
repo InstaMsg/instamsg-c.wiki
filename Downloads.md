@@ -30,10 +30,10 @@ This application does not add any "additional application" logic, and is used pr
 | AR501 | Tivaware Toolchain (on Ubuntu) | GPRS (2G/3G) | Telit-GL868-Dual | 
 | Lanner-PC | Ubuntu | GPRS (2G/3G), Ethernet  | - | 
 | Maestro-E220 | OpenWRT (on Ubuntu) | GPRS (2G/3G), Ethernet, Wifi | - | 
-| Windows | Windows | Ethernet, Wifi | - | 
+| Windows | Visual Studio (on Windows) | Ethernet, Wifi | - | 
 | Proprietary SOC-1 | Keil (on Windows) | GPRS (2G/3G) | Simcom-800 | 
 | Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom-800C | 
-| Proprietary SOC-3 | Native | Ethernet | - | Serial | No |
+| Proprietary SOC-3 | MPLAB-X (on Windows) | Ethernet | - | Serial | No |
 | Proprietary SOC-3 | Atmel Studio (on Windows) | Ethernet, GPRS (2G/3G) | Simcom-5360 |
 
            
