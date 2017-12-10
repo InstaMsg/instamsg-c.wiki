@@ -34,7 +34,7 @@ This application does not add any "additional application" logic, and is used pr
 | Proprietary SOC-1 | uVision (on Windows) | GPRS (2G/3G) | Simcom-800 | 
 | Proprietary SOC-2 | Native | GPRS (2G/3G) | Simcom-800C | 
 | Proprietary SOC-3 | MPLAB-X (on Windows) | Ethernet | - | Serial | No |
-| Proprietary SOC-3 | Atmel Studio (on Windows) | Ethernet, GPRS (2G/3G) | Simcom-5360 |
+| Proprietary SOC-4 | Atmel Studio (on Windows) | Ethernet, GPRS (2G/3G) | Simcom-5360 |
 
            
                
